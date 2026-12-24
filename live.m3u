@@ -171,8 +171,12 @@ https://pull-mpeg-hs-cny-f5.douyincdn.com/live/31-v8vQqY6yG444eXo0tRGUEYrTRtuUvp
 https://pull-mpeg-hs-cny-f5.douyincdn.com/live/32-1CBU9w9Wj1S0cEYDPyjXobJeLBQpl23uFfHiOD06EYRyU9O4YHGaYE51GHgHQTNIJ8k5wKRyLBIhKLFO.flv
 #EXTINF:-1 tvg-name="中天新闻" tvg-id="中天新闻" group-title="抖音",中天新闻
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+#EXTINF:-1 tvg-name="中天新闻" tvg-id="中天新闻" group-title="抖音",中天新闻
+http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 tvg-name="寰宇新闻" tvg-id="寰宇新闻" group-title="抖音",寰宇新闻
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
+#EXTINF:-1 tvg-name="寰宇新闻" tvg-id="寰宇新闻" group-title="抖音",寰宇新闻
+http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/hyxw.flv
 #EXTINF:-1 tvg-name="CCTV4K" tvg-id="CCTV4K" group-title="央视频道",CCTV4K
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-name="CCTV4K" tvg-id="CCTV4K" group-title="央视频道",CCTV4K（咪咕源）
