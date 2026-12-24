@@ -1,246 +1,40 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
 #EXTINF:-1 tvg-name="CCTV1（银河源）" tvg-id="CCTV1（银河源）" group-title="央视频道",CCTV1（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="央视频道",CCTV1
-http://69.30.245.50/live/cctv1.m3u8
-#EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="央视频道",CCTV1
-http://198.204.240.250:82/live/cctv1.m3u8
-#EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="央视频道",CCTV1
-http://74.91.26.218:82/live/cctv1hd.m3u8
-#EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="央视频道",CCTV1
-https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
-#EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="央视频道",CCTV1
-http://bobohome.ignorelist.com:20247/migu?id=608807420.m3u8
-#EXTINF:-1 tvg-name="CCTV1（咪咕源）" tvg-id="CCTV1（咪咕源）" group-title="央视频道",CCTV1（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230242/index.m3u8
-#EXTINF:-1 tvg-name="CCTV1（移动源）" tvg-id="CCTV1（移动源）" group-title="央视频道",CCTV1（移动源）
-http://183.207.249.9/PLTV/3/224/3221225530/index.m3u8
-#EXTINF:-1 tvg-name="CCTV1（联通源）" tvg-id="CCTV1（联通源）" group-title="央视频道",CCTV1（联通源）
-http://116.147.111.52:1234/608807420
-#EXTINF:-1 tvg-name="CCTV1（电信源）" tvg-id="CCTV1（电信源）" group-title="央视频道",CCTV1（电信源）
-http://14.145.187.183:4022/rtp/239.77.0.86:5146
 #EXTINF:-1 tvg-name="CCTV2（银河源）" tvg-id="CCTV2（银河源）" group-title="央视频道",CCTV2（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV2" tvg-id="CCTV2" group-title="央视频道",CCTV2
-http://74.91.26.218:82/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-name="CCTV2" tvg-id="CCTV2" group-title="央视频道",CCTV2
-http://bobohome.ignorelist.com:20247/migu?id=631780532.m3u8
-#EXTINF:-1 tvg-name="CCTV2（咪咕源）" tvg-id="CCTV2（咪咕源）" group-title="央视频道",CCTV2（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228129/index.m3u8
-#EXTINF:-1 tvg-name="CCTV2（移动源）" tvg-id="CCTV2（移动源）" group-title="央视频道",CCTV2（移动源）
-http://39.136.48.5:8089/PLTV/88888888/224/3221225751/index.m3u8
-#EXTINF:-1 tvg-name="CCTV2（联通源）" tvg-id="CCTV2（联通源）" group-title="央视频道",CCTV2（联通源）
-http://119.167.231.18/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225612/index.m3u8
-#EXTINF:-1 tvg-name="CCTV2（电信源）" tvg-id="CCTV2（电信源）" group-title="央视频道",CCTV2（电信源）
-http://175.8.28.207:9999/tsfile/live/0002_1.m3u8
 #EXTINF:-1 tvg-name="CCTV3（银河源）" tvg-id="CCTV3（银河源）" group-title="央视频道",CCTV3（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV3" tvg-id="CCTV3" group-title="央视频道",CCTV3
-http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 tvg-name="CCTV3" tvg-id="CCTV3" group-title="央视频道",CCTV3
-http://bobohome.ignorelist.com:20247/migu?id=624878271.m3u8
-#EXTINF:-1 tvg-name="CCTV3（移动源）" tvg-id="CCTV3（移动源）" group-title="央视频道",CCTV3（移动源）
-http://183.207.249.14/PLTV/3/224/3221225588/index.m3u8
-#EXTINF:-1 tvg-name="CCTV3（联通源）" tvg-id="CCTV3（联通源）" group-title="央视频道",CCTV3（联通源）
-http://116.147.111.52:1234/624878271
-#EXTINF:-1 tvg-name="CCTV3（电信源）" tvg-id="CCTV3（电信源）" group-title="央视频道",CCTV3（电信源）
-http://175.8.28.207:9999/tsfile/live/0003_1.m3u8
 #EXTINF:-1 tvg-name="CCTV4（银河源）" tvg-id="CCTV4（银河源）" group-title="央视频道",CCTV4（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV4" tvg-id="CCTV4" group-title="央视频道",CCTV4
-http://74.91.26.218:82/live/cctv4hd.m3u8
-#EXTINF:-1 tvg-name="CCTV4" tvg-id="CCTV4" group-title="央视频道",CCTV4
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="CCTV4" tvg-id="CCTV4" group-title="央视频道",CCTV4
-http://bobohome.ignorelist.com:20247/migu?id=631780421.m3u8
-#EXTINF:-1 tvg-name="CCTV4（移动源）" tvg-id="CCTV4（移动源）" group-title="央视频道",CCTV4（移动源）
-http://183.207.249.11/PLTV/3/224/3221225534/index.m3u8
-#EXTINF:-1 tvg-name="CCTV4（联通源）" tvg-id="CCTV4（联通源）" group-title="央视频道",CCTV4（联通源）
-http://116.147.111.52:1234/631780421
-#EXTINF:-1 tvg-name="CCTV4（电信源）" tvg-id="CCTV4（电信源）" group-title="央视频道",CCTV4（电信源）
-http://182.151.211.171:808/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="CCTV5（银河源）" tvg-id="CCTV5（银河源）" group-title="央视频道",CCTV5（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV5" tvg-id="CCTV5" group-title="央视频道",CCTV5
-http://gmxw.7766.org:808/hls/93/index.m3u8
-#EXTINF:-1 tvg-name="CCTV5" tvg-id="CCTV5" group-title="央视频道",CCTV5
-http://bobohome.ignorelist.com:20247/migu?id=641886683.m3u8
-#EXTINF:-1 tvg-name="CCTV5（咪咕源）" tvg-id="CCTV5（咪咕源）" group-title="央视频道",CCTV5（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228849/index.m3u8
-#EXTINF:-1 tvg-name="CCTV5（移动源）" tvg-id="CCTV5（移动源）" group-title="央视频道",CCTV5（移动源）
-http://39.134.65.173/PLTV/88888888/224/3221225818/1.m3u8
-#EXTINF:-1 tvg-name="CCTV5（联通源）" tvg-id="CCTV5（联通源）" group-title="央视频道",CCTV5（联通源）
-http://112.132.214.218/liveplay-kk.rtxapp.com/live/program/live/CCTV5体育hd/4000000/mnf.m3u8
-#EXTINF:-1 tvg-name="CCTV5（电信源）" tvg-id="CCTV5（电信源）" group-title="央视频道",CCTV5（电信源）
-http://175.8.28.207:9999/tsfile/live/0005_1.m3u8
 #EXTINF:-1 tvg-name="CCTV5+（银河源）" tvg-id="CCTV5+（银河源）" group-title="央视频道",CCTV5+（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS-HQ/G_CCTV-5PLUS-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV5+" tvg-id="CCTV5+" group-title="央视频道",CCTV5+
-https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
-#EXTINF:-1 tvg-name="CCTV5+" tvg-id="CCTV5+" group-title="央视频道",CCTV5+
-https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
-#EXTINF:-1 tvg-name="CCTV5+" tvg-id="CCTV5+" group-title="央视频道",CCTV5+
-http://bobohome.ignorelist.com:20247/migu?id=641886773.m3u8
-#EXTINF:-1 tvg-name="CCTV5+（移动源）" tvg-id="CCTV5+（移动源）" group-title="央视频道",CCTV5+（移动源）
-http://183.207.249.14/PLTV/3/224/3221225604/index.m3u8
-#EXTINF:-1 tvg-name="CCTV5+（联通源）" tvg-id="CCTV5+（联通源）" group-title="央视频道",CCTV5+（联通源）
-http://116.147.111.52:1234/641886773
 #EXTINF:-1 tvg-name="CCTV6（银河源）" tvg-id="CCTV6（银河源）" group-title="央视频道",CCTV6（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV6" tvg-id="CCTV6" group-title="央视频道",CCTV6
-http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 tvg-name="CCTV6" tvg-id="CCTV6" group-title="央视频道",CCTV6
-http://198.204.240.250:82/live/cctv6.m3u8
-#EXTINF:-1 tvg-name="CCTV6" tvg-id="CCTV6" group-title="央视频道",CCTV6
-https://live.eac-news.com/CCTV/streams/cctv6.m3u8
-#EXTINF:-1 tvg-name="CCTV6" tvg-id="CCTV6" group-title="央视频道",CCTV6
-http://bobohome.ignorelist.com:20247/migu?id=624878396.m3u8
-#EXTINF:-1 tvg-name="CCTV6（移动源）" tvg-id="CCTV6（移动源）" group-title="央视频道",CCTV6（移动源）
-http://39.134.66.2/PLTV/88888888/224/3221225814/index.m3u8
-#EXTINF:-1 tvg-name="CCTV6（联通源）" tvg-id="CCTV6（联通源）" group-title="央视频道",CCTV6（联通源）
-http://116.147.111.52:1234/624878396
-#EXTINF:-1 tvg-name="CCTV6（电信源）" tvg-id="CCTV6（电信源）" group-title="央视频道",CCTV6（电信源）
-http://182.151.211.171:808/hls/6/index.m3u8
 #EXTINF:-1 tvg-name="CCTV7（银河源）" tvg-id="CCTV7（银河源）" group-title="央视频道",CCTV7（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV7" tvg-id="CCTV7" group-title="央视频道",CCTV7
-http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-name="CCTV7" tvg-id="CCTV7" group-title="央视频道",CCTV7
-http://bobohome.ignorelist.com:20247/migu?id=673168121.m3u8
-#EXTINF:-1 tvg-name="CCTV7（移动源）" tvg-id="CCTV7（移动源）" group-title="央视频道",CCTV7（移动源）
-http://183.207.249.9/PLTV/3/224/3221225546/1.m3u8
-#EXTINF:-1 tvg-name="CCTV7（联通源）" tvg-id="CCTV7（联通源）" group-title="央视频道",CCTV7（联通源）
-http://116.147.111.52:1234/673168121
-#EXTINF:-1 tvg-name="CCTV7（电信源）" tvg-id="CCTV7（电信源）" group-title="央视频道",CCTV7（电信源）
-http://175.8.28.207:9999/tsfile/live/0007_1.m3u8
 #EXTINF:-1 tvg-name="CCTV8（银河源）" tvg-id="CCTV8（银河源）" group-title="央视频道",CCTV8（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV8" tvg-id="CCTV8" group-title="央视频道",CCTV8
-http://74.91.26.218:82/live/cctv8hd.m3u8
-#EXTINF:-1 tvg-name="CCTV8" tvg-id="CCTV8" group-title="央视频道",CCTV8
-http://bobohome.ignorelist.com:20247/migu?id=624878356.m3u8
-#EXTINF:-1 tvg-name="CCTV8（移动源）" tvg-id="CCTV8（移动源）" group-title="央视频道",CCTV8（移动源）
-http://39.134.65.177/PLTV/88888888/224/3221225795/1.m3u8
-#EXTINF:-1 tvg-name="CCTV8（联通源）" tvg-id="CCTV8（联通源）" group-title="央视频道",CCTV8（联通源）
-http://116.147.111.52:1234/624878356
-#EXTINF:-1 tvg-name="CCTV8（电信源）" tvg-id="CCTV8（电信源）" group-title="央视频道",CCTV8（电信源）
-http://61.164.158.154:843/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225492/index.m3u8
 #EXTINF:-1 tvg-name="CCTV9（银河源）" tvg-id="CCTV9（银河源）" group-title="央视频道",CCTV9（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV9" tvg-id="CCTV9" group-title="央视频道",CCTV9
-https://xykt-fix.github.io/Y77.m3u8
-#EXTINF:-1 tvg-name="CCTV9" tvg-id="CCTV9" group-title="央视频道",CCTV9
-http://bobohome.ignorelist.com:20247/migu?id=673168140.m3u8
-#EXTINF:-1 tvg-name="CCTV9（移动源）" tvg-id="CCTV9（移动源）" group-title="央视频道",CCTV9（移动源）
-http://39.134.67.99/PLTV/88888888/224/3221225676/index.m3u8
-#EXTINF:-1 tvg-name="CCTV9（联通源）" tvg-id="CCTV9（联通源）" group-title="央视频道",CCTV9（联通源）
-http://116.147.111.52:1234/673168140
-#EXTINF:-1 tvg-name="CCTV9（电信源）" tvg-id="CCTV9（电信源）" group-title="央视频道",CCTV9（电信源）
-http://182.151.211.171:808/hls/9/index.m3u8
 #EXTINF:-1 tvg-name="CCTV10（银河源）" tvg-id="CCTV10（银河源）" group-title="央视频道",CCTV10（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV10" tvg-id="CCTV10" group-title="央视频道",CCTV10
-http://74.91.26.218:82/live/cctv10hd.m3u8
-#EXTINF:-1 tvg-name="CCTV10" tvg-id="CCTV10" group-title="央视频道",CCTV10
-https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-#EXTINF:-1 tvg-name="CCTV10" tvg-id="CCTV10" group-title="央视频道",CCTV10
-http://bobohome.ignorelist.com:20247/migu?id=624878405.m3u8
-#EXTINF:-1 tvg-name="CCTV10（移动源）" tvg-id="CCTV10（移动源）" group-title="央视频道",CCTV10（移动源）
-http://39.134.66.66/PLTV/88888888/224/3221225677/index.m3u8
-#EXTINF:-1 tvg-name="CCTV10（联通源）" tvg-id="CCTV10（联通源）" group-title="央视频道",CCTV10（联通源）
-http://116.147.111.52:1234/624878405
-#EXTINF:-1 tvg-name="CCTV10（电信源）" tvg-id="CCTV10（电信源）" group-title="央视频道",CCTV10（电信源）
-http://175.8.28.207:9999/tsfile/live/0010_1.m3u8
 #EXTINF:-1 tvg-name="CCTV11（银河源）" tvg-id="CCTV11（银河源）" group-title="央视频道",CCTV11（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV11" tvg-id="CCTV11" group-title="央视频道",CCTV11
-http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 tvg-name="CCTV11" tvg-id="CCTV11" group-title="央视频道",CCTV11
-http://bobohome.ignorelist.com:20247/migu?id=667987558.m3u8
-#EXTINF:-1 tvg-name="CCTV11（移动源）" tvg-id="CCTV11（移动源）" group-title="央视频道",CCTV11（移动源）
-http://117.148.179.163:80/PLTV/88888888/224/3221231711/1.m3u8
-#EXTINF:-1 tvg-name="CCTV11（联通源）" tvg-id="CCTV11（联通源）" group-title="央视频道",CCTV11（联通源）
-http://116.147.111.52:1234/667987558
-#EXTINF:-1 tvg-name="CCTV11（电信源）" tvg-id="CCTV11（电信源）" group-title="央视频道",CCTV11（电信源）
-http://175.8.28.207:9999/tsfile/live/0011_1.m3u8
 #EXTINF:-1 tvg-name="CCTV12（银河源）" tvg-id="CCTV12（银河源）" group-title="央视频道",CCTV12（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV12" tvg-id="CCTV12" group-title="央视频道",CCTV12
-http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-name="CCTV12" tvg-id="CCTV12" group-title="央视频道",CCTV12
-http://bobohome.ignorelist.com:20247/migu?id=673168185.m3u8
-#EXTINF:-1 tvg-name="CCTV12（咪咕源）" tvg-id="CCTV12（咪咕源）" group-title="央视频道",CCTV12（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229157/index.m3u8
-#EXTINF:-1 tvg-name="CCTV12（移动源）" tvg-id="CCTV12（移动源）" group-title="央视频道",CCTV12（移动源）
-http://39.134.65.173/PLTV/88888888/224/3221225669/1.m3u8
-#EXTINF:-1 tvg-name="CCTV12（联通源）" tvg-id="CCTV12（联通源）" group-title="央视频道",CCTV12（联通源）
-http://116.147.111.52:1234/673168185
-#EXTINF:-1 tvg-name="CCTV12（电信源）" tvg-id="CCTV12（电信源）" group-title="央视频道",CCTV12（电信源）
-http://175.8.28.207:9999/tsfile/live/0012_1.m3u8
 #EXTINF:-1 tvg-name="CCTV13（银河源）" tvg-id="CCTV13（银河源）" group-title="央视频道",CCTV13（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV13" tvg-id="CCTV13" group-title="央视频道",CCTV13
-http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-name="CCTV13" tvg-id="CCTV13" group-title="央视频道",CCTV13
-http://go.bkpcp.top/mg/cctv13
-#EXTINF:-1 tvg-name="CCTV13" tvg-id="CCTV13" group-title="央视频道",CCTV13
-http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 tvg-name="CCTV13" tvg-id="CCTV13" group-title="央视频道",CCTV13
-http://bobohome.ignorelist.com:20247/migu?id=608807423.m3u8
-#EXTINF:-1 tvg-name="CCTV13（移动源）" tvg-id="CCTV13（移动源）" group-title="央视频道",CCTV13（移动源）
-http://183.207.249.11/PLTV/3/224/3221225560/index.m3u8
-#EXTINF:-1 tvg-name="CCTV13（联通源）" tvg-id="CCTV13（联通源）" group-title="央视频道",CCTV13（联通源）
-http://116.147.111.52:1234/608807423
-#EXTINF:-1 tvg-name="CCTV13（电信源）" tvg-id="CCTV13（电信源）" group-title="央视频道",CCTV13（电信源）
-http://175.8.28.207:9999/tsfile/live/0013_1.m3u8
 #EXTINF:-1 tvg-name="CCTV14（银河源）" tvg-id="CCTV14（银河源）" group-title="央视频道",CCTV14（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV14" tvg-id="CCTV14" group-title="央视频道",CCTV14
-http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 tvg-name="CCTV14" tvg-id="CCTV14" group-title="央视频道",CCTV14
-http://bobohome.ignorelist.com:20247/migu?id=624878440.m3u8
-#EXTINF:-1 tvg-name="CCTV14（移动源）" tvg-id="CCTV14（移动源）" group-title="央视频道",CCTV14（移动源）
-http://39.134.66.66/PLTV/88888888/224/3221225674/index.m3u8
-#EXTINF:-1 tvg-name="CCTV14（联通源）" tvg-id="CCTV14（联通源）" group-title="央视频道",CCTV14（联通源）
-http://116.147.111.52:1234/624878440
-#EXTINF:-1 tvg-name="CCTV14（电信源）" tvg-id="CCTV14（电信源）" group-title="央视频道",CCTV14（电信源）
-http://175.8.28.207:9999/tsfile/live/0014_1.m3u8
 #EXTINF:-1 tvg-name="CCTV15（银河源）" tvg-id="CCTV15（银河源）" group-title="央视频道",CCTV15（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV15" tvg-id="CCTV15" group-title="央视频道",CCTV15
-http://gmxw.7766.org:808/hls/102/index.m3u8
-#EXTINF:-1 tvg-name="CCTV15" tvg-id="CCTV15" group-title="央视频道",CCTV15
-http://74.91.26.218:82/live/cctv15hd.m3u8
-#EXTINF:-1 tvg-name="CCTV15" tvg-id="CCTV15" group-title="央视频道",CCTV15
-http://bobohome.ignorelist.com:20247/migu?id=673168223.m3u8
-#EXTINF:-1 tvg-name="CCTV15（移动源）" tvg-id="CCTV15（移动源）" group-title="央视频道",CCTV15（移动源）
-http://39.136.48.11:8089/PLTV/88888888/224/3221226409/index.m3u8
-#EXTINF:-1 tvg-name="CCTV15（联通源）" tvg-id="CCTV15（联通源）" group-title="央视频道",CCTV15（联通源）
-http://116.147.111.52:1234/673168223
-#EXTINF:-1 tvg-name="CCTV15（电信源）" tvg-id="CCTV15（电信源）" group-title="央视频道",CCTV15（电信源）
-http://182.151.211.171:808/hls/15/index.m3u8
 #EXTINF:-1 tvg-name="CCTV16（银河源）" tvg-id="CCTV16（银河源）" group-title="央视频道",CCTV16（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV16" tvg-id="CCTV16" group-title="央视频道",CCTV16
-http://74.91.26.218:82/live/cctv16hd.m3u8
-#EXTINF:-1 tvg-name="CCTV16（移动源）" tvg-id="CCTV16（移动源）" group-title="央视频道",CCTV16（移动源）
-http://39.134.66.4/PLTV/88888888/224/3221225893/index.m3u8
-#EXTINF:-1 tvg-name="CCTV16（电信源）" tvg-id="CCTV16（电信源）" group-title="央视频道",CCTV16（电信源）
-http://182.151.211.171:808/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="CCTV17（银河源）" tvg-id="CCTV17（银河源）" group-title="央视频道",CCTV17（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
-https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
-https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
-http://74.91.26.218:82/live/cctv17hd.m3u8
-#EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
-http://bobohome.ignorelist.com:20247/migu?id=673168256.m3u8
-#EXTINF:-1 tvg-name="CCTV17（移动源）" tvg-id="CCTV17（移动源）" group-title="央视频道",CCTV17（移动源）
-http://39.134.65.183/PLTV/88888888/224/3221225708/1.m3u8
-#EXTINF:-1 tvg-name="CCTV17（联通源）" tvg-id="CCTV17（联通源）" group-title="央视频道",CCTV17（联通源）
-http://116.147.111.52:1234/673168256
 #EXTINF:-1 tvg-name="CCTV4K" tvg-id="CCTV4K" group-title="央视频道",CCTV4K
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-name="CCTV4K（咪咕源）" tvg-id="CCTV4K（咪咕源）" group-title="央视频道",CCTV4K（咪咕源）
@@ -265,206 +59,40 @@ https://cdn-6.nxplay.com.br/CGTN/index.m3u8
 http://bobohome.ignorelist.com:20247/migu?id=609017205.m3u8
 #EXTINF:-1 tvg-name="北京卫视（银河源）" tvg-id="北京卫视（银河源）" group-title="卫视频道",北京卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
-#EXTINF:-1 tvg-name="北京卫视" tvg-id="北京卫视" group-title="卫视频道",北京卫视
-http://go.bkpcp.top/mg/bjws
-#EXTINF:-1 tvg-name="北京卫视" tvg-id="北京卫视" group-title="卫视频道",北京卫视
-http://ivi.bupt.edu.cn/hls/btv1.m3u8
-#EXTINF:-1 tvg-name="北京卫视" tvg-id="北京卫视" group-title="卫视频道",北京卫视
-http://bobohome.ignorelist.com:20247/migu?id=630287636.m3u8
-#EXTINF:-1 tvg-name="北京卫视（咪咕源）" tvg-id="北京卫视（咪咕源）" group-title="卫视频道",北京卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229085/index.m3u8
-#EXTINF:-1 tvg-name="北京卫视（移动源）" tvg-id="北京卫视（移动源）" group-title="卫视频道",北京卫视（移动源）
-http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225796/index.m3u8
-#EXTINF:-1 tvg-name="北京卫视（联通源）" tvg-id="北京卫视（联通源）" group-title="卫视频道",北京卫视（联通源）
-http://116.147.111.52:1234/630287636
 #EXTINF:-1 tvg-name="东方卫视（银河源）" tvg-id="东方卫视（银河源）" group-title="卫视频道",东方卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
-#EXTINF:-1 tvg-name="东方卫视" tvg-id="东方卫视" group-title="卫视频道",东方卫视
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-#EXTINF:-1 tvg-name="东方卫视" tvg-id="东方卫视" group-title="卫视频道",东方卫视
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 tvg-name="东方卫视" tvg-id="东方卫视" group-title="卫视频道",东方卫视
-http://bobohome.ignorelist.com:20247/migu?id=651632648.m3u8
-#EXTINF:-1 tvg-name="东方卫视（咪咕源）" tvg-id="东方卫视（咪咕源）" group-title="卫视频道",东方卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221227964/index.m3u8
-#EXTINF:-1 tvg-name="东方卫视（移动源）" tvg-id="东方卫视（移动源）" group-title="卫视频道",东方卫视（移动源）
-http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225797/index.m3u8
-#EXTINF:-1 tvg-name="东方卫视（联通源）" tvg-id="东方卫视（联通源）" group-title="卫视频道",东方卫视（联通源）
-http://116.147.111.52:1234/651632648
 #EXTINF:-1 tvg-name="湖南卫视（银河源）" tvg-id="湖南卫视（银河源）" group-title="卫视频道",湖南卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-name="湖南卫视（咪咕源）" tvg-id="湖南卫视（咪咕源）" group-title="卫视频道",湖南卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221230232/index.m3u8
-#EXTINF:-1 tvg-name="湖南卫视（移动源）" tvg-id="湖南卫视（移动源）" group-title="卫视频道",湖南卫视（移动源）
-http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225799/index.m3u8
-#EXTINF:-1 tvg-name="湖南卫视（联通源）" tvg-id="湖南卫视（联通源）" group-title="卫视频道",湖南卫视（联通源）
-http://61.163.181.78:85/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="浙江卫视（银河源）" tvg-id="浙江卫视（银河源）" group-title="卫视频道",浙江卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
-#EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 tvg-name="浙江卫视（咪咕源）" tvg-id="浙江卫视（咪咕源）" group-title="卫视频道",浙江卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229352/index.m3u8
-#EXTINF:-1 tvg-name="浙江卫视（移动源）" tvg-id="浙江卫视（移动源）" group-title="卫视频道",浙江卫视（移动源）
-http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8
 #EXTINF:-1 tvg-name="江苏卫视（银河源）" tvg-id="江苏卫视（银河源）" group-title="卫视频道",江苏卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" tvg-id="江苏卫视" group-title="卫视频道",江苏卫视
-http://bobohome.ignorelist.com:20247/migu?id=623899368.m3u8
-#EXTINF:-1 tvg-name="江苏卫视（咪咕源）" tvg-id="江苏卫视（咪咕源）" group-title="卫视频道",江苏卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228032/index.m3u8
-#EXTINF:-1 tvg-name="江苏卫视（移动源）" tvg-id="江苏卫视（移动源）" group-title="卫视频道",江苏卫视（移动源）
-http://183.207.248.71/cntv/live1/jiangsustv/jiangsustv
-#EXTINF:-1 tvg-name="江苏卫视（联通源）" tvg-id="江苏卫视（联通源）" group-title="卫视频道",江苏卫视（联通源）
-http://116.147.111.52:1234/623899368
 #EXTINF:-1 tvg-name="安徽卫视（银河源）" tvg-id="安徽卫视（银河源）" group-title="卫视频道",安徽卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" tvg-id="安徽卫视" group-title="卫视频道",安徽卫视
-https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
-#EXTINF:-1 tvg-name="安徽卫视（咪咕源）" tvg-id="安徽卫视（咪咕源）" group-title="卫视频道",安徽卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229086/index.m3u8
-#EXTINF:-1 tvg-name="安徽卫视（移动源）" tvg-id="安徽卫视（移动源）" group-title="卫视频道",安徽卫视（移动源）
-http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226203/index.m3u8
-#EXTINF:-1 tvg-name="安徽卫视（联通源）" tvg-id="安徽卫视（联通源）" group-title="卫视频道",安徽卫视（联通源）
-http://125.43.249.76:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东卫视（银河源）" tvg-id="广东卫视（银河源）" group-title="卫视频道",广东卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
-#EXTINF:-1 tvg-name="广东卫视" tvg-id="广东卫视" group-title="卫视频道",广东卫视
-https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-#EXTINF:-1 tvg-name="广东卫视" tvg-id="广东卫视" group-title="卫视频道",广东卫视
-http://bobohome.ignorelist.com:20247/migu?id=608831231.m3u8
-#EXTINF:-1 tvg-name="广东卫视（咪咕源）" tvg-id="广东卫视（咪咕源）" group-title="卫视频道",广东卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229088/index.m3u8
-#EXTINF:-1 tvg-name="广东卫视（移动源）" tvg-id="广东卫视（移动源）" group-title="卫视频道",广东卫视（移动源）
-http://39.134.65.208/PLTV/88888888/224/3221225966/main.m3u8
-#EXTINF:-1 tvg-name="广东卫视（联通源）" tvg-id="广东卫视（联通源）" group-title="卫视频道",广东卫视（联通源）
-http://116.147.111.52:1234/608831231
-#EXTINF:-1 tvg-name="广东卫视（电信源）" tvg-id="广东卫视（电信源）" group-title="卫视频道",广东卫视（电信源）
-http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳卫视（银河源）" tvg-id="深圳卫视（银河源）" group-title="卫视频道",深圳卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" tvg-id="深圳卫视" group-title="卫视频道",深圳卫视
-https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
-#EXTINF:-1 tvg-name="深圳卫视（咪咕源）" tvg-id="深圳卫视（咪咕源）" group-title="卫视频道",深圳卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229113/index.m3u8
-#EXTINF:-1 tvg-name="深圳卫视（移动源）" tvg-id="深圳卫视（移动源）" group-title="卫视频道",深圳卫视（移动源）
-http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8
 #EXTINF:-1 tvg-name="天津卫视（银河源）" tvg-id="天津卫视（银河源）" group-title="卫视频道",天津卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
-#EXTINF:-1 tvg-name="天津卫视（咪咕源）" tvg-id="天津卫视（咪咕源）" group-title="卫视频道",天津卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228905/index.m3u8
-#EXTINF:-1 tvg-name="天津卫视（移动源）" tvg-id="天津卫视（移动源）" group-title="卫视频道",天津卫视（移动源）
-http://183.207.249.12/PLTV/4/224/3221225808/index.m3u8
-#EXTINF:-1 tvg-name="天津卫视（电信源）" tvg-id="天津卫视（电信源）" group-title="卫视频道",天津卫视（电信源）
-http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东卫视（银河源）" tvg-id="山东卫视（银河源）" group-title="卫视频道",山东卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
-#EXTINF:-1 tvg-name="山东卫视" tvg-id="山东卫视" group-title="卫视频道",山东卫视
-http://125.210.152.18:9090/live/SDWSHD_H265.m3u8
-#EXTINF:-1 tvg-name="山东卫视（咪咕源）" tvg-id="山东卫视（咪咕源）" group-title="卫视频道",山东卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221227909/index.m3u8
-#EXTINF:-1 tvg-name="山东卫视（移动源）" tvg-id="山东卫视（移动源）" group-title="卫视频道",山东卫视（移动源）
-http://223.110.243.171/PLTV/3/224/3221227258/index.m3u8
-#EXTINF:-1 tvg-name="山东卫视（联通源）" tvg-id="山东卫视（联通源）" group-title="卫视频道",山东卫视（联通源）
-http://125.43.249.76:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视（银河源）" tvg-id="辽宁卫视（银河源）" group-title="卫视频道",辽宁卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
-http://125.210.152.18:9090/live/LNWSHD_H265.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
-http://bobohome.ignorelist.com:20247/migu?id=630291707.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视（咪咕源）" tvg-id="辽宁卫视（咪咕源）" group-title="卫视频道",辽宁卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229112/index.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视（移动源）" tvg-id="辽宁卫视（移动源）" group-title="卫视频道",辽宁卫视（移动源）
-http://183.207.249.12/PLTV/4/224/3221225802/index.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视（联通源）" tvg-id="辽宁卫视（联通源）" group-title="卫视频道",辽宁卫视（联通源）
-http://116.147.111.52:1234/630291707
 #EXTINF:-1 tvg-name="黑龙江卫视（银河源）" tvg-id="黑龙江卫视（银河源）" group-title="卫视频道",黑龙江卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
-http://bobohome.ignorelist.com:20247/migu?id=738906901.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视（咪咕源）" tvg-id="黑龙江卫视（咪咕源）" group-title="卫视频道",黑龙江卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228374/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视（移动源）" tvg-id="黑龙江卫视（移动源）" group-title="卫视频道",黑龙江卫视（移动源）
-http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225802/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视（银河源）" tvg-id="吉林卫视（银河源）" group-title="卫视频道",吉林卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
-http://bobohome.ignorelist.com:20247/migu?id=947472500.m3u8
-#EXTINF:-1 tvg-name="吉林卫视（咪咕源）" tvg-id="吉林卫视（咪咕源）" group-title="卫视频道",吉林卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229049/index.m3u8
-#EXTINF:-1 tvg-name="吉林卫视（移动源）" tvg-id="吉林卫视（移动源）" group-title="卫视频道",吉林卫视（移动源）
-http://39.136.18.70/cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226078/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="吉林卫视（联通源）" tvg-id="吉林卫视（联通源）" group-title="卫视频道",吉林卫视（联通源）
-http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北卫视（银河源）" tvg-id="河北卫视（银河源）" group-title="卫视频道",河北卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
-#EXTINF:-1 tvg-name="河北卫视" tvg-id="河北卫视" group-title="卫视频道",河北卫视
-https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
-#EXTINF:-1 tvg-name="河北卫视" tvg-id="河北卫视" group-title="卫视频道",河北卫视
-http://bobohome.ignorelist.com:20247/migu?id=962042070.m3u8
-#EXTINF:-1 tvg-name="河北卫视（咪咕源）" tvg-id="河北卫视（咪咕源）" group-title="卫视频道",河北卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229071/index.m3u8
-#EXTINF:-1 tvg-name="河北卫视（移动源）" tvg-id="河北卫视（移动源）" group-title="卫视频道",河北卫视（移动源）
-http://39.136.18.70/cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226058/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="河北卫视（联通源）" tvg-id="河北卫视（联通源）" group-title="卫视频道",河北卫视（联通源）
-http://116.147.111.52:1234/962042070
 #EXTINF:-1 tvg-name="河南卫视（银河源）" tvg-id="河南卫视（银河源）" group-title="卫视频道",河南卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-id="河南卫视" group-title="卫视频道",河南卫视
-http://bobohome.ignorelist.com:20247/migu?id=790187291.m3u8
-#EXTINF:-1 tvg-name="河南卫视（咪咕源）" tvg-id="河南卫视（咪咕源）" group-title="卫视频道",河南卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229371/index.m3u8
-#EXTINF:-1 tvg-name="河南卫视（移动源）" tvg-id="河南卫视（移动源）" group-title="卫视频道",河南卫视（移动源）
-http://39.136.18.70/cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226032/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="河南卫视（联通源）" tvg-id="河南卫视（联通源）" group-title="卫视频道",河南卫视（联通源）
-http://116.147.111.52:1234/790187291
 #EXTINF:-1 tvg-name="湖北卫视（银河源）" tvg-id="湖北卫视（银河源）" group-title="卫视频道",湖北卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
-http://bobohome.ignorelist.com:20247/migu?id=947472496.m3u8
-#EXTINF:-1 tvg-name="湖北卫视（咪咕源）" tvg-id="湖北卫视（咪咕源）" group-title="卫视频道",湖北卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229107/index.m3u8
-#EXTINF:-1 tvg-name="湖北卫视（移动源）" tvg-id="湖北卫视（移动源）" group-title="卫视频道",湖北卫视（移动源）
-http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226206/index.m3u8
-#EXTINF:-1 tvg-name="湖北卫视（联通源）" tvg-id="湖北卫视（联通源）" group-title="卫视频道",湖北卫视（联通源）
-http://116.147.111.52:1234/947472496
 #EXTINF:-1 tvg-name="江西卫视（银河源）" tvg-id="江西卫视（银河源）" group-title="卫视频道",江西卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
-#EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" group-title="卫视频道",江西卫视
-https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" group-title="卫视频道",江西卫视
-http://125.210.152.18:9090/live/JXWSHD_H265.m3u8
-#EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" group-title="卫视频道",江西卫视
-http://bobohome.ignorelist.com:20247/migu?id=783847495.m3u8
-#EXTINF:-1 tvg-name="江西卫视（咪咕源）" tvg-id="江西卫视（咪咕源）" group-title="卫视频道",江西卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229374/index.m3u8
-#EXTINF:-1 tvg-name="江西卫视（移动源）" tvg-id="江西卫视（移动源）" group-title="卫视频道",江西卫视（移动源）
-http://183.207.248.71/cntv/live1/jiangxistv/jiangxistv
-#EXTINF:-1 tvg-name="江西卫视（联通源）" tvg-id="江西卫视（联通源）" group-title="卫视频道",江西卫视（联通源）
-http://116.147.111.52:1234/783847495
 #EXTINF:-1 tvg-name="东南卫视（银河源）" tvg-id="东南卫视（银河源）" group-title="卫视频道",东南卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
-#EXTINF:-1 tvg-name="东南卫视" tvg-id="东南卫视" group-title="卫视频道",东南卫视
-http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 tvg-name="东南卫视" tvg-id="东南卫视" group-title="卫视频道",东南卫视
-http://bobohome.ignorelist.com:20247/migu?id=849116810.m3u8
-#EXTINF:-1 tvg-name="东南卫视（咪咕源）" tvg-id="东南卫视（咪咕源）" group-title="卫视频道",东南卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229068/index.m3u8
-#EXTINF:-1 tvg-name="东南卫视（移动源）" tvg-id="东南卫视（移动源）" group-title="卫视频道",东南卫视（移动源）
-http://39.136.18.70/cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226061/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="东南卫视（联通源）" tvg-id="东南卫视（联通源）" group-title="卫视频道",东南卫视（联通源）
-http://116.147.111.52:1234/849116810
 #EXTINF:-1 tvg-name="海峡卫视" tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-name="海峡卫视" tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
@@ -473,50 +101,14 @@ http://bobohome.ignorelist.com:20247/migu?id=849119120.m3u8
 http://116.147.111.52:1234/849119120
 #EXTINF:-1 tvg-name="四川卫视（银河源）" tvg-id="四川卫视（银河源）" group-title="卫视频道",四川卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
-#EXTINF:-1 tvg-name="四川卫视" tvg-id="四川卫视" group-title="卫视频道",四川卫视
-https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="四川卫视" tvg-id="四川卫视" group-title="卫视频道",四川卫视
-https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="四川卫视" tvg-id="四川卫视" group-title="卫视频道",四川卫视
-http://125.210.152.18:9090/live/SCWSHD_H265.m3u8
-#EXTINF:-1 tvg-name="四川卫视（咪咕源）" tvg-id="四川卫视（咪咕源）" group-title="卫视频道",四川卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229064/index.m3u8
-#EXTINF:-1 tvg-name="四川卫视（移动源）" tvg-id="四川卫视（移动源）" group-title="卫视频道",四川卫视（移动源）
-http://112.25.48.68/live/program/live/scws/1300000/mnf.m3u8
 #EXTINF:-1 tvg-name="重庆卫视（银河源）" tvg-id="重庆卫视（银河源）" group-title="卫视频道",重庆卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
-#EXTINF:-1 tvg-name="重庆卫视" tvg-id="重庆卫视" group-title="卫视频道",重庆卫视
-http://bobohome.ignorelist.com:20247/migu?id=738910914.m3u8
-#EXTINF:-1 tvg-name="重庆卫视（咪咕源）" tvg-id="重庆卫视（咪咕源）" group-title="卫视频道",重庆卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229061/index.m3u8
-#EXTINF:-1 tvg-name="重庆卫视（移动源）" tvg-id="重庆卫视（移动源）" group-title="卫视频道",重庆卫视（移动源）
-http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226202/index.m3u8
-#EXTINF:-1 tvg-name="重庆卫视（联通源）" tvg-id="重庆卫视（联通源）" group-title="卫视频道",重庆卫视（联通源）
-http://116.147.111.52:1234/738910914
 #EXTINF:-1 tvg-name="云南卫视（银河源）" tvg-id="云南卫视（银河源）" group-title="卫视频道",云南卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
-#EXTINF:-1 tvg-name="云南卫视" tvg-id="云南卫视" group-title="卫视频道",云南卫视
-https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8
-#EXTINF:-1 tvg-name="云南卫视（咪咕源）" tvg-id="云南卫视（咪咕源）" group-title="卫视频道",云南卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229055/index.m3u8
-#EXTINF:-1 tvg-name="云南卫视（移动源）" tvg-id="云南卫视（移动源）" group-title="卫视频道",云南卫视（移动源）
-http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8
 #EXTINF:-1 tvg-name="贵州卫视（银河源）" tvg-id="贵州卫视（银河源）" group-title="卫视频道",贵州卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" tvg-id="贵州卫视" group-title="卫视频道",贵州卫视
-https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="贵州卫视" tvg-id="贵州卫视" group-title="卫视频道",贵州卫视
-http://125.210.152.18:9090/live/GZWSHD_H265.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" tvg-id="贵州卫视" group-title="卫视频道",贵州卫视
-https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
-#EXTINF:-1 tvg-name="贵州卫视（咪咕源）" tvg-id="贵州卫视（咪咕源）" group-title="卫视频道",贵州卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228123/index.m3u8
-#EXTINF:-1 tvg-name="贵州卫视（移动源）" tvg-id="贵州卫视（移动源）" group-title="卫视频道",贵州卫视（移动源）
-http://39.134.115.163:8080/PLTV/88888910/224/3221225728/index.m3u8
 #EXTINF:-1 tvg-name="广西卫视（银河源）" tvg-id="广西卫视（银河源）" group-title="卫视频道",广西卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
-#EXTINF:-1 tvg-name="广西卫视（咪咕源）" tvg-id="广西卫视（咪咕源）" group-title="卫视频道",广西卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221228122/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" tvg-id="陕西卫视" group-title="卫视频道",陕西卫视
 https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="陕西卫视" tvg-id="陕西卫视" group-title="卫视频道",陕西卫视
@@ -533,110 +125,24 @@ https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671e
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229074/index.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视（银河源）" tvg-id="甘肃卫视（银河源）" group-title="卫视频道",甘肃卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
-#EXTINF:-1 tvg-name="甘肃卫视（咪咕源）" tvg-id="甘肃卫视（咪咕源）" group-title="卫视频道",甘肃卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229077/index.m3u8
-#EXTINF:-1 tvg-name="甘肃卫视（移动源）" tvg-id="甘肃卫视（移动源）" group-title="卫视频道",甘肃卫视（移动源）
-http://183.207.248.71:80/cntv/live1/n-gansustv/n-gansustv
-#EXTINF:-1 tvg-name="甘肃卫视（电信源）" tvg-id="甘肃卫视（电信源）" group-title="卫视频道",甘肃卫视（电信源）
-http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视（银河源）" tvg-id="宁夏卫视（银河源）" group-title="卫视频道",宁夏卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-http://bobohome.ignorelist.com:20247/migu?id=738910535.m3u8
-#EXTINF:-1 tvg-name="宁夏卫视（咪咕源）" tvg-id="宁夏卫视（咪咕源）" group-title="卫视频道",宁夏卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229080/index.m3u8
-#EXTINF:-1 tvg-name="宁夏卫视（移动源）" tvg-id="宁夏卫视（移动源）" group-title="卫视频道",宁夏卫视（移动源）
-http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8
-#EXTINF:-1 tvg-name="宁夏卫视（联通源）" tvg-id="宁夏卫视（联通源）" group-title="卫视频道",宁夏卫视（联通源）
-http://116.147.111.52:1234/738910535
 #EXTINF:-1 tvg-name="青海卫视（银河源）" tvg-id="青海卫视（银河源）" group-title="卫视频道",青海卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
-#EXTINF:-1 tvg-name="青海卫视" tvg-id="青海卫视" group-title="卫视频道",青海卫视
-https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
-#EXTINF:-1 tvg-name="青海卫视" tvg-id="青海卫视" group-title="卫视频道",青海卫视
-http://bobohome.ignorelist.com:20247/migu?id=947472506.m3u8
-#EXTINF:-1 tvg-name="青海卫视（咪咕源）" tvg-id="青海卫视（咪咕源）" group-title="卫视频道",青海卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229067/index.m3u8
-#EXTINF:-1 tvg-name="青海卫视（移动源）" tvg-id="青海卫视（移动源）" group-title="卫视频道",青海卫视（移动源）
-http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8
-#EXTINF:-1 tvg-name="青海卫视（联通源）" tvg-id="青海卫视（联通源）" group-title="卫视频道",青海卫视（联通源）
-http://116.147.111.52:1234/947472506
 #EXTINF:-1 tvg-name="内蒙古卫视（银河源）" tvg-id="内蒙古卫视（银河源）" group-title="卫视频道",内蒙古卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
-https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
-https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
-http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视（咪咕源）" tvg-id="内蒙古卫视（咪咕源）" group-title="卫视频道",内蒙古卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229043/index.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视（移动源）" tvg-id="内蒙古卫视（移动源）" group-title="卫视频道",内蒙古卫视（移动源）
-http://223.110.245.173/PLTV/4/224/3221225836/index.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视（联通源）" tvg-id="内蒙古卫视（联通源）" group-title="卫视频道",内蒙古卫视（联通源）
-http://1.24.190.98:10080/hls/39/index.m3u8
 #EXTINF:-1 tvg-name="新疆卫视（银河源）" tvg-id="新疆卫视（银河源）" group-title="卫视频道",新疆卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
-#EXTINF:-1 tvg-name="新疆卫视" tvg-id="新疆卫视" group-title="卫视频道",新疆卫视
-https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="新疆卫视" tvg-id="新疆卫视" group-title="卫视频道",新疆卫视
-https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
-#EXTINF:-1 tvg-name="新疆卫视（咪咕源）" tvg-id="新疆卫视（咪咕源）" group-title="卫视频道",新疆卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229116/index.m3u8
-#EXTINF:-1 tvg-name="新疆卫视（移动源）" tvg-id="新疆卫视（移动源）" group-title="卫视频道",新疆卫视（移动源）
-http://183.207.248.71:80/cntv/live1/n-xjtv1/n-xjtv1
-#EXTINF:-1 tvg-name="新疆卫视（电信源）" tvg-id="新疆卫视（电信源）" group-title="卫视频道",新疆卫视（电信源）
-http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 #EXTINF:-1 tvg-name="西藏卫视（银河源）" tvg-id="西藏卫视（银河源）" group-title="卫视频道",西藏卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" tvg-id="西藏卫视" group-title="卫视频道",西藏卫视
-https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="西藏卫视" tvg-id="西藏卫视" group-title="卫视频道",西藏卫视
-https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
-#EXTINF:-1 tvg-name="西藏卫视（移动源）" tvg-id="西藏卫视（移动源）" group-title="卫视频道",西藏卫视（移动源）
-http://183.207.249.16/PLTV/3/224/3221225523/index.m3u8
 #EXTINF:-1 tvg-name="延边卫视（银河源）" tvg-id="延边卫视（银河源）" group-title="卫视频道",延边卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YANBIAN/G_YANBIAN.m3u8
-#EXTINF:-1 tvg-name="延边卫视" tvg-id="延边卫视" group-title="卫视频道",延边卫视
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
-#EXTINF:-1 tvg-name="延边卫视" tvg-id="延边卫视" group-title="卫视频道",延边卫视
-https://srs.iyb983.cn:443/video/CYS/index.m3u8
-#EXTINF:-1 tvg-name="延边卫视" tvg-id="延边卫视" group-title="卫视频道",延边卫视
-https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 tvg-name="延边卫视（移动源）" tvg-id="延边卫视（移动源）" group-title="卫视频道",延边卫视（移动源）
-http://223.110.245.139/PLTV/4/224/3221227002/index.m3u8
 #EXTINF:-1 tvg-name="海南卫视（银河源）" tvg-id="海南卫视（银河源）" group-title="卫视频道",海南卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
-#EXTINF:-1 tvg-name="海南卫视" tvg-id="海南卫视" group-title="卫视频道",海南卫视
-http://bobohome.ignorelist.com:20247/migu?id=947472502.m3u8
-#EXTINF:-1 tvg-name="海南卫视（咪咕源）" tvg-id="海南卫视（咪咕源）" group-title="卫视频道",海南卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221227912/index.m3u8
-#EXTINF:-1 tvg-name="海南卫视（联通源）" tvg-id="海南卫视（联通源）" group-title="卫视频道",海南卫视（联通源）
-http://116.147.111.52:1234/947472502
 #EXTINF:-1 tvg-name="三沙卫视（银河源）" tvg-id="三沙卫视（银河源）" group-title="卫视频道",三沙卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SANSHA-HQ/G_SANSHA-HQ.m3u8
-#EXTINF:-1 tvg-name="三沙卫视" tvg-id="三沙卫视" group-title="卫视频道",三沙卫视
-http://bobohome.ignorelist.com:20247/migu?id=961023778.m3u8
-#EXTINF:-1 tvg-name="三沙卫视（联通源）" tvg-id="三沙卫视（联通源）" group-title="卫视频道",三沙卫视（联通源）
-http://120.87.19.109:80/PLTV/88888973/224/3221226649/10000100000000060000000002048494_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xAzrGSdlkbJrazIxHM46TEQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
-#EXTINF:-1 tvg-name="三沙卫视（电信源）" tvg-id="三沙卫视（电信源）" group-title="卫视频道",三沙卫视（电信源）
-http://117.64.102.133:4022/rtp/238.1.78.27:6144
 #EXTINF:-1 tvg-name="兵团卫视（银河源）" tvg-id="兵团卫视（银河源）" group-title="卫视频道",兵团卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
-#EXTINF:-1 tvg-name="兵团卫视" tvg-id="兵团卫视" group-title="卫视频道",兵团卫视
-http://bobohome.ignorelist.com:20247/migu?id=956923145.m3u8
-#EXTINF:-1 tvg-name="兵团卫视（咪咕源）" tvg-id="兵团卫视（咪咕源）" group-title="卫视频道",兵团卫视（咪咕源）
-http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229046/index.m3u8
-#EXTINF:-1 tvg-name="兵团卫视（移动源）" tvg-id="兵团卫视（移动源）" group-title="卫视频道",兵团卫视（移动源）
-http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8
-#EXTINF:-1 tvg-name="兵团卫视（联通源）" tvg-id="兵团卫视（联通源）" group-title="卫视频道",兵团卫视（联通源）
-http://120.87.19.109:80/PLTV/88888973/224/3221225696/10000100000000060000000000334045_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xmRMiroXzqGLRSoFEMCk9RwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 #EXTINF:-1 tvg-name="厦门卫视（咪咕源）" tvg-id="厦门卫视（咪咕源）" group-title="卫视频道",厦门卫视（咪咕源）
 http://live.aikan.miguvideo.com/PLTV/88888888/224/3221229184/index.m3u8
 #EXTINF:-1 tvg-name="厦门卫视（移动源）" tvg-id="厦门卫视（移动源）" group-title="卫视频道",厦门卫视（移动源）
@@ -645,14 +151,6 @@ http://112.25.48.68/live/program/live/xmws/1300000/mnf.m3u8
 http://120.87.19.109:80/PLTV/88888973/224/3221225703/10000100000000060000000000334140_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xNLdKftnEzOPe45uw59KUAQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 #EXTINF:-1 tvg-name="康巴卫视（银河源）" tvg-id="康巴卫视（银河源）" group-title="卫视频道",康巴卫视（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KANGBA/G_KANGBA.m3u8
-#EXTINF:-1 tvg-name="康巴卫视" tvg-id="康巴卫视" group-title="卫视频道",康巴卫视
-http://scgctvshow.sctv.com/hdlive/kangba/1.m3u8
-#EXTINF:-1 tvg-name="康巴卫视（移动源）" tvg-id="康巴卫视（移动源）" group-title="卫视频道",康巴卫视（移动源）
-http://223.110.245.139/PLTV/4/224/3221227008/index.m3u8
-#EXTINF:-1 tvg-name="康巴卫视（联通源）" tvg-id="康巴卫视（联通源）" group-title="卫视频道",康巴卫视（联通源）
-http://111.202.12.159:8080/3zvkK28/1000/live.m3u8
-#EXTINF:-1 tvg-name="康巴卫视（电信源）" tvg-id="康巴卫视（电信源）" group-title="卫视频道",康巴卫视（电信源）
-http://110.185.237.164:8888/hls/30/index.m3u8
 #EXTINF:-1 tvg-name="吉林市综合" tvg-id="吉林市综合" group-title="吉林本地",吉林市综合
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
 #EXTINF:-1 tvg-name="吉林生活" tvg-id="吉林生活" group-title="吉林本地",吉林生活
