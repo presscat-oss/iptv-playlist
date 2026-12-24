@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+#EXTINF:-1 tvg-name="2026-12-24" tvg-id="2026-12-24" group-title="央视频道",2026-12-24
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV1（银河源）" tvg-id="CCTV1（银河源）" group-title="央视频道",CCTV1（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV2（银河源）" tvg-id="CCTV2（银河源）" group-title="央视频道",CCTV2（银河源）
@@ -250,7 +252,7 @@ http://ali-sgp-hlspull.snackvideo.in/live/418c7c3a22aa6eede779fec08654145a.flv
 #EXTINF:-1 tvg-name="TVB生活台" tvg-id="TVB生活台" group-title="港台频道",TVB生活台
 http://62.210.89.250:24696/?id=22e9fb8f0459e0bb
 #EXTINF:-1 tvg-name="ViuTV（抖音源）" tvg-id="ViuTV（抖音源）" group-title="港台频道",ViuTV（抖音源）
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+https://pull-mpeg-hs-cny-f5.douyincdn.com/live/viu-fQEGE1dq0SJMpzsX0qxBBI4YqUMc1wnzqi7a8PtWDim0KyjNvaDFJ7x57EHZasmOcfkzpn8BitYyb7HJ.flv
 #EXTINF:-1 tvg-name="ViuTVsix（抖音源）" tvg-id="ViuTVsix（抖音源）" group-title="港台频道",ViuTVsix（抖音源）
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 #EXTINF:-1 tvg-name="HOYTV（抖音源）" tvg-id="HOYTV（抖音源）" group-title="港台频道",HOYTV（抖音源）
@@ -461,6 +463,12 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8#http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="台湾频道",中视
+https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
+#EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="台湾频道",中视
+http://37.27.111.214:8080/live/7/hls.m3u8
+#EXTINF:-1 tvg-name="华视" tvg-id="华视" group-title="台湾频道",华视
+https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
 #EXTINF:-1 tvg-name="民视新闻" tvg-id="民视新闻" group-title="台湾频道",民视新闻
 http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
 #EXTINF:-1 tvg-name="民视影剧" tvg-id="民视影剧" group-title="台湾频道",民视影剧
@@ -505,6 +513,8 @@ https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
 http://cdn5.163189.xyz/163189/dsdy
 #EXTINF:-1 tvg-name="三立新闻" tvg-id="三立新闻" group-title="台湾频道",三立新闻
 https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
+#EXTINF:-1 tvg-name="三立台湾" tvg-id="三立台湾" group-title="台湾频道",三立台湾
+https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 #EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 #EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
@@ -537,8 +547,6 @@ https://8.fast.hidns.vip/163189/lhox
 https://cdn3.indevs.in/stream/live/typd/
 #EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
 https://cdn3.indevs.in/stream/live/ccm/
-#EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="台湾频道",中视
-http://37.27.111.214:8080/live/7/hls.m3u8
 #EXTINF:-1 tvg-name="中天亚洲" tvg-id="中天亚洲" group-title="台湾频道",中天亚洲
 http://194.147.100.152/jsy/p3.php/?id=twMZoDpMXCg3S7IXKeu89w&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
 #EXTINF:-1 tvg-name="纬来体育" tvg-id="纬来体育" group-title="台湾频道",纬来体育
