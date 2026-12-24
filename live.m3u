@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-#EXTINF:-1 tvg-name="2026-12-25 01:30" tvg-id="2026-12-25 01:30" group-title="2026-12-25 01:30",2026-12-25 01:30
+#EXTINF:-1 tvg-name="2026-12-25 05:13" tvg-id="2026-12-25 05:13" group-title="2026-12-25 05:13",2026-12-25 05:13
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="银河",CCTV1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -12,7 +12,7 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV5" tvg-id="CCTV5" group-title="银河",CCTV5
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" tvg-id="CCTV5+" group-title="银河",CCTV5+
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS-HQ/G_CCTV-5PLUS-HQ.m3u8
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
 #EXTINF:-1 tvg-name="CCTV6" tvg-id="CCTV6" group-title="银河",CCTV6
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV7" tvg-id="CCTV7" group-title="银河",CCTV7
@@ -123,8 +123,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KAKU/G_KAKU.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" tvg-id="金鹰卡通" group-title="银河",金鹰卡通
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
-#EXTINF:-1 tvg-name="优漫卡通" tvg-id="优漫卡通" group-title="银河",优漫卡通
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YOUMAN/G_YOUMAN.m3u8
 #EXTINF:-1 tvg-name="江苏体育" tvg-id="江苏体育" group-title="银河",江苏体育
 http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY
 #EXTINF:-1 tvg-name="江苏公共" tvg-id="江苏公共" group-title="银河",江苏公共
@@ -141,6 +139,14 @@ http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY
 http://183.207.248.71/gitv/live1/G_NJSB/G_NJSB
 #EXTINF:-1 tvg-name="北京纪实科教" tvg-id="北京纪实科教" group-title="银河",北京纪实科教
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HQ/G_BEIJINGJS-HQ.m3u8
+#EXTINF:-1 tvg-name="优漫卡通" tvg-id="优漫卡通" group-title="银河",优漫卡通
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YOUMAN/G_YOUMAN.m3u8
+#EXTINF:-1 tvg-name="惊艳1" tvg-id="惊艳1" group-title="抖音",惊艳1
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
+#EXTINF:-1 tvg-name="松视1" tvg-id="松视1" group-title="抖音",松视1
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
+#EXTINF:-1 tvg-name="香蕉2" tvg-id="香蕉2" group-title="抖音",香蕉2
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
 #EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="抖音",翡翠台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="抖音",TVBPlus
@@ -699,6 +705,8 @@ https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 #EXTINF:-1 tvg-name="DW 西班牙语" tvg-id="DW 西班牙语" group-title="官方直播源",DW 西班牙语
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-name="DW 俄语" tvg-id="DW 俄语" group-title="官方直播源",DW 俄语
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 tvg-name="France 24 英语" tvg-id="France 24 英语" group-title="官方直播源",France 24 英语
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
 #EXTINF:-1 tvg-name="France 24 法语" tvg-id="France 24 法语" group-title="官方直播源",France 24 法语
