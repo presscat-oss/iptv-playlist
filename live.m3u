@@ -393,70 +393,24 @@ http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/in
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 #EXTINF:-1 tvg-name="通化综合" tvg-id="通化综合" group-title="吉林本地",通化综合
 http://139.211.217.79:9004/hls/75/index.m3u8
-#EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="港台频道",凤凰中文
-https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
-#EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="港台频道",凤凰中文
-http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-#EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="港台频道",凤凰中文
-https://live.chinalife-p.com.cn/live/V4mzYJLojFgcPxSYjTHec3D5l9m1oBKUkS70mge3JSw7dDwnORBfGI5mywzOs4.flv
-#EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="港台频道",凤凰中文
-https://shipinbofang.trawe.cn/live/kapc0I17vi5SAdlxEQ4YMDyTxgkT7NjCmMgr7nEp4cha2SuXwA6cEANeSlG9JbX.flv
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" group-title="港台频道",凤凰资讯
-https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" group-title="港台频道",凤凰资讯
-http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" group-title="港台频道",凤凰资讯
-https://live.chinalife-p.com.cn/live/eMFxGJJdV0nFbzfUyXo4yHpyUZ9UBHnSrn1u9de3yXmJBWkZiEsGKNGeGir4Ou.flv
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" group-title="港台频道",凤凰资讯
-https://shipinbofang.trawe.cn/live/MxzU3tAWhKOV7X4YCVEO6EKSk5AiMjtipYMhXDbqGfgLw87NmmjipuURIT1DqU.flv
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" group-title="港台频道",凤凰资讯
-http://yjql-pull.ksc-test.com/live/927vdufm69djhuud.flv
-#EXTINF:-1 tvg-name="凤凰香港" tvg-id="凤凰香港" group-title="港台频道",凤凰香港
-https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
-#EXTINF:-1 tvg-name="凤凰香港" tvg-id="凤凰香港" group-title="港台频道",凤凰香港
-http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
-#EXTINF:-1 tvg-name="凤凰香港" tvg-id="凤凰香港" group-title="港台频道",凤凰香港
-https://live.chinalife-p.com.cn/live/6ClIXrYSd7UEEMsx9UaBxq6Zg1TYLxKEaiU1PZMoq8SwAwBK0jfMpvsyL5w6.flv
-#EXTINF:-1 tvg-name="凤凰香港" tvg-id="凤凰香港" group-title="港台频道",凤凰香港
-http://yjql-pull.ksc-test.com/live/k2u4mqsu8r2wqr4n.flv
-#EXTINF:-1 tvg-name="凤凰香港" tvg-id="凤凰香港" group-title="港台频道",凤凰香港
-http://83dalshocjcy.gzstv.com/live/MLxrfwvpli5aQneqnXAcuBuSeddYMR.flv
+#EXTINF:-1 tvg-name="凤凰中文（抖音源）" tvg-id="凤凰中文（抖音源）" group-title="港台频道",凤凰中文（抖音源）
+https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fhzw-T1h7Ksh0oVuCDaZVpmY8FjqLCPoSoDoxwCdIKqnkvUa2aJVUav5wamV1J9dI5Jfxs9rTV33WC6ANSg4x.flv
+#EXTINF:-1 tvg-name="凤凰资讯（抖音源）" tvg-id="凤凰资讯（抖音源）" group-title="港台频道",凤凰资讯（抖音源）
+https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fhzx-QOQ3EGSphrUndLR6fKgETonrBAFq2LxKiJyHAs4Z8OGgYYDi6NF3zgvEyFxg3a7i47ERgk2DFCQYz2bo.flv
+#EXTINF:-1 tvg-name="凤凰香港（抖音源）" tvg-id="凤凰香港（抖音源）" group-title="港台频道",凤凰香港（抖音源）
+https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fhxg-PYckmAI3QBfQuABfeqsUvrEI19gi10kvNHua57pU5bCrTO0fL8bZp13wfIk1ZrxcWi4mFNAYpkIqPXf7.flv
 #EXTINF:-1 tvg-name="凤凰电影" tvg-id="凤凰电影" group-title="港台频道",凤凰电影
 https://shipinbofang.trawe.cn/live/BgobR3Zw7XY17eNddBRTTkYAk6kYprThJMxM48y2C2nYlDg2VbGrIkNfNzCA3J.flv
 #EXTINF:-1 tvg-name="凤凰电影" tvg-id="凤凰电影" group-title="港台频道",凤凰电影
 http://yjql-pull.ksc-test.com/live/cbak2esvvfaqn2nq.flv
-#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="港台频道",翡翠台
-https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
-#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="港台频道",翡翠台
-https://cdn3.indevs.in/stream/tvb/fct/
-#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="港台频道",翡翠台
-https://play1.hebitt.com/live/FC-Iv4KVVGD6NPM9rezTWOdWp6JPJQbUjrLhXzToTEq76FVKGKonomzIPh50y2lXuagmtrUUe7KIzt3gxgK.flv
-#EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
-https://cdn3.indevs.in/stream/tvb/mzt/
-#EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
-https://play1.hebitt.com/live/MZ-LKHLpKcElfh2fWvcaXQ9DxHOdVKjTyEOL11TAGarkulYqIJH7C7iAJo5Oybi6X7MJvxQdZV1wLiVeIfF.flv
-#EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
-https://play.ynjtt.com/live/KdaC8rqekvchmwH5p7YKa6kxXLv3fHDGBvRkOVr75hiGI8RQIw8FWaG0Af236x.flv
-#EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
-https://live.chinalife-p.com.cn/live/sKlVaZi4Joedb4QjARkvRA10Q2lJrJBM1V3t3ATtLtiUMumphtQtmoIC2qRdSGEP.flv
-#EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
-https://shipinbofang.trawe.cn/live/GNYrzcol15PL0IWvzoYCSky72urXYlovt2s7ZijXdCoToyrb2ORhxloTfbwxvbd.flv
-#EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="港台频道",TVBPlus
-https://cdn3.indevs.in/stream/tvb/tvbp/
-#EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="港台频道",TVBPlus
-https://smt.1678520.xyz/163189/tvbp
-#EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="港台频道",TVBPlus
-https://play1.hebitt.com/live/TVB-VuJWujAMCVTFexS4yVJRC3o6y4k3KcmkUJop0kzmBoHZqaWgumMZ7fDSXLu82jh5Kda6K5h3uu4UgPM0.flv
-#EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="港台频道",TVBPlus
-https://live.chinalife-p.com.cn/live/Tgj0p6EV4snEBnghOL6YNehm885nUtkE5gij09GEtxiJcRy8lbE2CHfkhOLjtCB.flv
-#EXTINF:-1 tvg-name="无线新闻台" tvg-id="无线新闻台" group-title="港台频道",无线新闻台
-https://play1.hebitt.com/live/WX-f9VlIXkkW3mhyXFlMZ0DHFZYmvfUTdx8U3n2xlp2ke0gjDE4lRMi6ApGReyQgg7acOPyU55EIym0P7qL.flv
-#EXTINF:-1 tvg-name="无线新闻台" tvg-id="无线新闻台" group-title="港台频道",无线新闻台
-https://play.ynjtt.com/live/7J3ttt1GvScRraZsPKfF3vLUm5v8T2yeHQ5ynh88sL2HLkrTUqfZkLrOeoIyZ.flv
-#EXTINF:-1 tvg-name="无线新闻台" tvg-id="无线新闻台" group-title="港台频道",无线新闻台
-https://shipinbofang.trawe.cn/live/x6qPe8K7rNr7efIphe0acXgpVDhnLgKtW6IyjH78dqf2fHOxqDhXN0cKBqTEq3.flv
-#EXTINF:-1 tvg-name="无线新闻台" tvg-id="无线新闻台" group-title="港台频道",无线新闻台
-https://live.chinalife-p.com.cn/live/ty404tuWNlzJHAY2mhJXEabhdnqcTynZRX2ZBL3fjSdvmPzLxu0v5GUWak9qXv5.flv
+#EXTINF:-1 tvg-name="翡翠台（抖音源）" tvg-id="翡翠台（抖音源）" group-title="港台频道",翡翠台（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1 tvg-name="明珠台（抖音源）" tvg-id="明珠台（抖音源）" group-title="港台频道",明珠台（抖音源）
+https://pull-mpeg-hs-cny-f5.douyincdn.com/live/mz-ZlP3JXWe9qb10xtFZZh2g5rJXnd0opkO5bXfe9azXJ9YkKlN0mJ8l4W1gz32brzVZr1RsRHf8W816YB0.flv
+#EXTINF:-1 tvg-name="TVBPlus（抖音源）" tvg-id="TVBPlus（抖音源）" group-title="港台频道",TVBPlus（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
+#EXTINF:-1 tvg-name="无线新闻台（抖音源）" tvg-id="无线新闻台（抖音源）" group-title="港台频道",无线新闻台（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 #EXTINF:-1 tvg-name="TVB星河" tvg-id="TVB星河" group-title="港台频道",TVB星河
 https://cdn3.indevs.in/stream/live/tvbxh/
 #EXTINF:-1 tvg-name="TVB星河" tvg-id="TVB星河" group-title="港台频道",TVB星河
@@ -473,48 +427,16 @@ http://yjql-pull.ksc-test.com/live/4pnzurzpqa7h9b9c.flv
 http://ali-sgp-hlspull.snackvideo.in/live/418c7c3a22aa6eede779fec08654145a.flv
 #EXTINF:-1 tvg-name="TVB生活台" tvg-id="TVB生活台" group-title="港台频道",TVB生活台
 http://62.210.89.250:24696/?id=22e9fb8f0459e0bb
-#EXTINF:-1 tvg-name="ViuTV" tvg-id="ViuTV" group-title="港台频道",ViuTV
-https://hrtv.118138.xyz/hr/VklVVFY.m3u8
-#EXTINF:-1 tvg-name="ViuTV" tvg-id="ViuTV" group-title="港台频道",ViuTV
-https://live.chinalife-p.com.cn/live/h2JwcIEYMUUjeCEI8VNtDpofglQZEGZJFdaDanS2NeaxzQ4DRxXbgx155y2T7l.flv
-#EXTINF:-1 tvg-name="ViuTV" tvg-id="ViuTV" group-title="港台频道",ViuTV
-http://83dalshocjcy.gzstv.com/live/zJgdxK42vl04RVYxWPjW23SvliVwqq.flv
-#EXTINF:-1 tvg-name="ViuTV" tvg-id="ViuTV" group-title="港台频道",ViuTV
-http://62.210.89.250:24696/?id=0bc381addf13982f
-#EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" group-title="港台频道",ViuTVsix
-https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
-#EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" group-title="港台频道",ViuTVsix
-https://live.chinalife-p.com.cn/live/V8WzXZUIKPqJijbOMoqY77ngzMP1BiURYU8N6yl4rT0Tn7332RtYGJmtJ6I2LCXG.flv
-#EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" group-title="港台频道",ViuTVsix
-http://83dalshocjcy.gzstv.com/live/m2nW98vYhEx4b6orzHjOPPJD9p0l2g.flv
-#EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" group-title="港台频道",ViuTVsix
-http://62.210.89.250:24696/?id=c49e0f37458abac4
-#EXTINF:-1 tvg-name="HOYTV" tvg-id="HOYTV" group-title="港台频道",HOYTV
-https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
-#EXTINF:-1 tvg-name="HOYTV" tvg-id="HOYTV" group-title="港台频道",HOYTV
-https://play1.hebitt.com/live/HOY77-B4V2FPLnlQbrecVYXqqD1aulE3xmzy6Ysd1L88k2Z6evF6lEdrQ66DAet7LoNbbyhCOWVVFHx5EkXAie.flv
-#EXTINF:-1 tvg-name="HOYTV" tvg-id="HOYTV" group-title="港台频道",HOYTV
-https://live.chinalife-p.com.cn/live/n2iKZN3Utd1vgPTtbwgrNeFOZX9WQJmoYIvZy0oHMCqQXDy5jXuq5FLZu1TA.flv
-#EXTINF:-1 tvg-name="HOYTV" tvg-id="HOYTV" group-title="港台频道",HOYTV
-http://pl1463.uwiqjp.cn/live/hG6TFbxMDG27s8z8oZ3ucBhbyCl4H7.flv
-#EXTINF:-1 tvg-name="HOY资讯台" tvg-id="HOY资讯台" group-title="港台频道",HOY资讯台
-https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
-#EXTINF:-1 tvg-name="HOY资讯台" tvg-id="HOY资讯台" group-title="港台频道",HOY资讯台
-https://play1.hebitt.com/live/HOY78-D4WmqjfoB4rTbu67IjHMJHoW8gfM4fFIexWvMuyhdwl6TkvqRRJgkuiqL4I0tLvijejW8qcmmhetnqpk.flv
-#EXTINF:-1 tvg-name="HOY资讯台" tvg-id="HOY资讯台" group-title="港台频道",HOY资讯台
-http://yjql-pull.ksc-test.com/live/p9jcuv2b9fqrnwmz.flv
-#EXTINF:-1 tvg-name="HOY资讯台" tvg-id="HOY资讯台" group-title="港台频道",HOY资讯台
-https://live.chinalife-p.com.cn/live/DRTFRJpyItz7OlxY9SNH7afTGHxy9qh53IM17yn7JN6ilVRjRpR5bTLjwvy8B5UR.flv
-#EXTINF:-1 tvg-name="HOY财经台" tvg-id="HOY财经台" group-title="港台频道",HOY财经台
-https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
-#EXTINF:-1 tvg-name="HOY财经台" tvg-id="HOY财经台" group-title="港台频道",HOY财经台
-https://play1.hebitt.com/live/HOY76-UPMSIHLWCwOr4piHGxsP5GbIMFdP9m2NdNCZ0VoV4EaqQlcNlKEoZ8XBmzzKxdQFYUNrWrxvnbsN5Opi.flv
-#EXTINF:-1 tvg-name="HOY财经台" tvg-id="HOY财经台" group-title="港台频道",HOY财经台
-http://yjql-pull.ksc-test.com/live/uh87dcakguhzjyhh.flv
-#EXTINF:-1 tvg-name="HOY财经台" tvg-id="HOY财经台" group-title="港台频道",HOY财经台
-https://live.chinalife-p.com.cn/live/ZtM2OLWhBDpC1D591NDEGktA4d8SPMdHd8uRiIn1bcOfcVHn8wZy2yobTvAvNJ.flv
-#EXTINF:-1 tvg-name="HOY财经台" tvg-id="HOY财经台" group-title="港台频道",HOY财经台
-http://83dalshocjcy.gzstv.com/live/WMREMsaUncbPvktn8aiCEOaYojvdCL.flv
+#EXTINF:-1 tvg-name="ViuTV（抖音源）" tvg-id="ViuTV（抖音源）" group-title="港台频道",ViuTV（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+#EXTINF:-1 tvg-name="ViuTVsix（抖音源）" tvg-id="ViuTVsix（抖音源）" group-title="港台频道",ViuTVsix（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
+#EXTINF:-1 tvg-name="HOYTV（抖音源）" tvg-id="HOYTV（抖音源）" group-title="港台频道",HOYTV（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
+#EXTINF:-1 tvg-name="HOY资讯台（抖音源）" tvg-id="HOY资讯台（抖音源）" group-title="港台频道",HOY资讯台（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
+#EXTINF:-1 tvg-name="HOY财经台（抖音源）" tvg-id="HOY财经台（抖音源）" group-title="港台频道",HOY财经台（抖音源）
+https://pull-mpeg-hs-cny-f5.douyincdn.com/live/76-lSqus2PHYNGHa0gCwYNqveXWQt6hAwol29l00huvUNQeW73GQ0fpSq6eY5XY7ytyQKqMWzeOkrQcjp76.flv
 #EXTINF:-1 tvg-name="now新闻台" tvg-id="now新闻台" group-title="港台频道",now新闻台
 https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="now新闻台" tvg-id="now新闻台" group-title="港台频道",now新闻台
@@ -609,24 +531,10 @@ http://agora-play.huiliu.net/live/yjdw8xvhzn7a2fr9.flv
 http://83dalshocjcy.gzstv.com/live/qG227XbLOMbpatT3GhjBDLHit2b8QF.flv
 #EXTINF:-1 tvg-name="nowSports2" tvg-id="nowSports2" group-title="港台频道",nowSports2
 http://62.210.89.250:24696/?id=81430c7c7e32814d
-#EXTINF:-1 tvg-name="RTHK31" tvg-id="RTHK31" group-title="港台频道",RTHK31
-https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
-#EXTINF:-1 tvg-name="RTHK31" tvg-id="RTHK31" group-title="港台频道",RTHK31
-https://live.chinalife-p.com.cn/live/XRm2gbp759uGHTvVRobEDbP2u0pHDfUaym3eoTtXQGWSklcRzMFn2MTWJbJLqsLH.flv
-#EXTINF:-1 tvg-name="RTHK31" tvg-id="RTHK31" group-title="港台频道",RTHK31
-http://yjql-pull.ksc-test.com/live/mbcrk9843t546y9s.flv
-#EXTINF:-1 tvg-name="RTHK31" tvg-id="RTHK31" group-title="港台频道",RTHK31
-http://62.210.89.250:24696/?id=83b1f9c608ed890c
-#EXTINF:-1 tvg-name="RTHK31" tvg-id="RTHK31" group-title="港台频道",RTHK31
-https://fast.hidns.vip/163189/rthk31
-#EXTINF:-1 tvg-name="RTHK32" tvg-id="RTHK32" group-title="港台频道",RTHK32
-https://live.chinalife-p.com.cn/live/SZRDOTWpGH75RFMNZKp8ULQzfvFxSkHcru2zsASmumwZS2ZVh7nnbu6JSkeg.flv
-#EXTINF:-1 tvg-name="RTHK32" tvg-id="RTHK32" group-title="港台频道",RTHK32
-http://yjql-pull.ksc-test.com/live/yxufz7pu9rsnfyxv.flv
-#EXTINF:-1 tvg-name="RTHK32" tvg-id="RTHK32" group-title="港台频道",RTHK32
-http://62.210.89.250:24696/?id=5f52861070d8ad8a
-#EXTINF:-1 tvg-name="RTHK32" tvg-id="RTHK32" group-title="港台频道",RTHK32
-https://fast.hidns.vip/163189/rthk32
+#EXTINF:-1 tvg-name="RTHK31（抖音源）" tvg-id="RTHK31（抖音源）" group-title="港台频道",RTHK31（抖音源）
+https://pull-mpeg-hs-cny-f5.douyincdn.com/live/31-v8vQqY6yG444eXo0tRGUEYrTRtuUvp2OjqPCrESQ7iPouFwZ6UXsG9uvl5XRjpeWk35t1DqYRsMyV4fq.flv
+#EXTINF:-1 tvg-name="RTHK32（抖音源）" tvg-id="RTHK32（抖音源）" group-title="港台频道",RTHK32（抖音源）
+https://pull-mpeg-hs-cny-f5.douyincdn.com/live/32-1CBU9w9Wj1S0cEYDPyjXobJeLBQpl23uFfHiOD06EYRyU9O4YHGaYE51GHgHQTNIJ8k5wKRyLBIhKLFO.flv
 #EXTINF:-1 tvg-name="RTHK33" tvg-id="RTHK33" group-title="港台频道",RTHK33
 https://play1.hebitt.com/live/RK33-rPSRXaKVZ27Emw9oEhJEohAvbnIrjBZfGimrhi4W8PLyQOWd5EDgbXbU8ek4FTc0RP7sZ0M0bRt0A3Uf.flv
 #EXTINF:-1 tvg-name="RTHK33" tvg-id="RTHK33" group-title="港台频道",RTHK33
@@ -657,12 +565,8 @@ https://live.chinalife-p.com.cn/live/D0PFse7KReqcmZVbcATiVUQ7qgRucPyPbxDfUIdTKG4
 http://yjql-pull.ksc-test.com/live/55273dt49kwqj9fa.flv
 #EXTINF:-1 tvg-name="MySports3" tvg-id="MySports3" group-title="港台频道",MySports3
 https://live.chinalife-p.com.cn/live/AibDxA2PLBf0hAM0LtfUZL9WYTtjv2o258ozdHeXLLVmv4cfjw8f0ry1mLrsb.flv
-#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
-https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
-#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
-http://62.210.89.250:24696/?id=52a580a5b6eecabd
-#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
-http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+#EXTINF:-1 tvg-name="美亚电影台（抖音源）" tvg-id="美亚电影台（抖音源）" group-title="港台频道",美亚电影台（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/HKTV_MY13359.flv
 #EXTINF:-1 tvg-name="澳门莲花" tvg-id="澳门莲花" group-title="港台频道",澳门莲花
 https://cc.123.rr.kg/163189/amlh
 #EXTINF:-1 tvg-name="澳门莲花" tvg-id="澳门莲花" group-title="港台频道",澳门莲花
@@ -683,7 +587,7 @@ https://cdn6.cc.cd/163189/asam
 https://cc.123.rr.kg/163189/as
 #EXTINF:-1 tvg-name="澳视卫星" tvg-id="澳视卫星" group-title="港台频道",澳视卫星
 https://cdn6.cc.cd/163189/as
-#EXTINF:-1 tvg-name="中天新闻" tvg-id="中天新闻" group-title="台湾频道",中天新闻
+#EXTINF:-1 tvg-name="中天新闻（抖音源）" tvg-id="中天新闻（抖音源）" group-title="台湾频道",中天新闻（抖音源）
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8#http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
@@ -699,8 +603,6 @@ https://smt.1678520.xyz/163189/dsxj
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 #EXTINF:-1 tvg-name="靖天电影" tvg-id="靖天电影" group-title="台湾频道",靖天电影
 https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
-#EXTINF:-1 tvg-name="靖天电影" tvg-id="靖天电影" group-title="台湾频道",靖天电影
-https://cdn12.178.indevs.in/163189/jtdy
 #EXTINF:-1 tvg-name="龙华电影" tvg-id="龙华电影" group-title="台湾频道",龙华电影
 https://8.fast.hidns.vip/163189/lhdy
 #EXTINF:-1 tvg-name="龙华经典" tvg-id="龙华经典" group-title="台湾频道",龙华经典
@@ -719,81 +621,3 @@ https://8.fast.hidns.vip/163189/lhox
 https://cdn3.indevs.in/stream/live/typd/
 #EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
 https://cdn3.indevs.in/stream/live/ccm/
-#EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
-https://10.fast.hidns.vip/163189/ccm/
-#EXTINF:-1 tvg-name="中视新闻" tvg-id="中视新闻" group-title="台湾频道",中视新闻
-http://50.7.218.42:8278/ca73a13c37/playlist.m3u8?tid=mee3f06f682eb&ct=18335&tsum=7491cceca17c1e2af05824583855f8bd
-#EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
-http://61.221.215.25:8800/hls/9/index.m3u8
-#EXTINF:-1 tvg-name="东森洋片" tvg-id="东森洋片" group-title="台湾频道",东森洋片
-http://120.84.96.29:808/hls/33/index.m3u8
-#EXTINF:-1 tvg-name="东森电影" tvg-id="东森电影" group-title="台湾频道",东森电影
-http://120.84.96.29:808/hls/32/index.m3u8
-#EXTINF:-1 tvg-name="三立台湾" tvg-id="三立台湾" group-title="台湾频道",三立台湾
-http://59.125.101.187:8501/http/60.251.39.91:8081/hls/65/807/ch20.m3u8
-#EXTINF:-1 tvg-name="三立戏剧" tvg-id="三立戏剧" group-title="台湾频道",三立戏剧
-http://61.221.215.25:8800/hls/41/index.m3u8
-#EXTINF:-1 tvg-name="纬来精采" tvg-id="纬来精采" group-title="台湾频道",纬来精采
-http://61.221.215.25:8800/hls/48/index.m3u8
-#EXTINF:-1 tvg-name="八大戏剧" tvg-id="八大戏剧" group-title="台湾频道",八大戏剧
-http://61.221.215.25:8800/hls/39/index.m3u8
-#EXTINF:-1 tvg-name="靖天映画" tvg-id="靖天映画" group-title="台湾频道",靖天映画
-https://cdn12.178.indevs.in/163189/jtyh
-#EXTINF:-1 tvg-name="靖天戏剧" tvg-id="靖天戏剧" group-title="台湾频道",靖天戏剧
-https://cdn12.178.indevs.in/163189/jtxj
-#EXTINF:-1 tvg-name="靖洋戏剧" tvg-id="靖洋戏剧" group-title="台湾频道",靖洋戏剧
-https://cdn12.178.indevs.in/163189/jyxj
-#EXTINF:-1 tvg-name="采昌影剧" tvg-id="采昌影剧" group-title="台湾频道",采昌影剧
-https://cdn12.178.indevs.in/163189/ccyj
-#EXTINF:-1 tvg-name="影迷数位电影台" tvg-id="影迷数位电影台" group-title="台湾频道",影迷数位电影台
-https://cdn12.178.indevs.in/163189/ymswdyt
-#EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="抖音系",凤凰中文
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fhzw-T1h7Ksh0oVuCDaZVpmY8FjqLCPoSoDoxwCdIKqnkvUa2aJVUav5wamV1J9dI5Jfxs9rTV33WC6ANSg4x.flv
-#EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="抖音系",凤凰中文
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/ywCdE49gOTdekPOQGeyb0Ch0gajt8Q.flv
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" group-title="抖音系",凤凰资讯
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fhzx-QOQ3EGSphrUndLR6fKgETonrBAFq2LxKiJyHAs4Z8OGgYYDi6NF3zgvEyFxg3a7i47ERgk2DFCQYz2bo.flv
-#EXTINF:-1 tvg-name="凤凰香港" tvg-id="凤凰香港" group-title="抖音系",凤凰香港
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fhxg-PYckmAI3QBfQuABfeqsUvrEI19gi10kvNHua57pU5bCrTO0fL8bZp13wfIk1ZrxcWi4mFNAYpkIqPXf7.flv
-#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="抖音系",翡翠台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
-#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="抖音系",翡翠台
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fc-lelypvqcKKV1jAevEPFbNfUQBupZo7ODBa6WMJzv0h1uoxcvhaB2U7y2HaYGFSzVZtjygCtyhY4kYuDZ.flv
-#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="抖音系",翡翠台
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/noIz2thXxV8s90Q0xkwhtrb85t3JC8.flv
-#EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="抖音系",明珠台
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/mz-ZlP3JXWe9qb10xtFZZh2g5rJXnd0opkO5bXfe9azXJ9YkKlN0mJ8l4W1gz32brzVZr1RsRHf8W816YB0.flv
-#EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="抖音系",TVBPlus
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
-#EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="抖音系",TVBPlus
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/tvb-0BWQgmqlHyDGJlvhvAZEwunqta2F2YE7IJZhOgbUYJbmytlgvh1XvqOzsaAXhdx0jVdHI0wKfs8lp9uz.flv
-#EXTINF:-1 tvg-name="无线新闻台" tvg-id="无线新闻台" group-title="抖音系",无线新闻台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
-#EXTINF:-1 tvg-name="无线新闻台" tvg-id="无线新闻台" group-title="抖音系",无线新闻台
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/wxxw-2nrTgfWASHsGyMxVa0hKWyHnmdX0N3QZUJCi4xdhHFyfHiln7xSdfiO2BCYGyM1I5noQJaS5AYSRJoNQ.flv
-#EXTINF:-1 tvg-name="ViuTV" tvg-id="ViuTV" group-title="抖音系",ViuTV
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
-#EXTINF:-1 tvg-name="ViuTV" tvg-id="ViuTV" group-title="抖音系",ViuTV
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/viu-fQEGE1dq0SJMpzsX0qxBBI4YqUMc1wnzqi7a8PtWDim0KyjNvaDFJ7x57EHZasmOcfkzpn8BitYyb7HJ.flv
-#EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" group-title="抖音系",ViuTVsix
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
-#EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" group-title="抖音系",ViuTVsix
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/viu6-mYiVJ1UFzwUTwlz4vpOxCOgTKW7MWozfZXKtdmYwdCmK7mmJeHQnNUJU26cgd43A6RMbEh6FbHdZ1utj.flv
-#EXTINF:-1 tvg-name="HOYTV" tvg-id="HOYTV" group-title="抖音系",HOYTV
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
-#EXTINF:-1 tvg-name="HOYTV" tvg-id="HOYTV" group-title="抖音系",HOYTV
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/77-Uaig9ydwZPBdmf9ELYsrlTYIl2z9zfIigx6kWDUXsFDfKT7lmlnwvDUc5vMWIH9ZPEwDaoseVbTAJgFk.flv
-#EXTINF:-1 tvg-name="HOY资讯台" tvg-id="HOY资讯台" group-title="抖音系",HOY资讯台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
-#EXTINF:-1 tvg-name="HOY资讯台" tvg-id="HOY资讯台" group-title="抖音系",HOY资讯台
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/78-JnKVKEMw8yU50cwzKOFgUxE7hYrBceFuzomx0jsrHFjqgCRgG57TmM4zmNijuIZCrq1AZBPY267dj61t.flv
-#EXTINF:-1 tvg-name="HOY财经台" tvg-id="HOY财经台" group-title="抖音系",HOY财经台
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/76-lSqus2PHYNGHa0gCwYNqveXWQt6hAwol29l00huvUNQeW73GQ0fpSq6eY5XY7ytyQKqMWzeOkrQcjp76.flv
-#EXTINF:-1 tvg-name="RTHK31" tvg-id="RTHK31" group-title="抖音系",RTHK31
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/31-v8vQqY6yG444eXo0tRGUEYrTRtuUvp2OjqPCrESQ7iPouFwZ6UXsG9uvl5XRjpeWk35t1DqYRsMyV4fq.flv
-#EXTINF:-1 tvg-name="RTHK32" tvg-id="RTHK32" group-title="抖音系",RTHK32
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/32-1CBU9w9Wj1S0cEYDPyjXobJeLBQpl23uFfHiOD06EYRyU9O4YHGaYE51GHgHQTNIJ8k5wKRyLBIhKLFO.flv
-#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="抖音系",美亚电影台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/HKTV_MY13359.flv
-#EXTINF:-1 tvg-name="中天新闻" tvg-id="中天新闻" group-title="抖音系",中天新闻
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
