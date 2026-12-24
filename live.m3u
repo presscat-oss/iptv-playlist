@@ -481,6 +481,10 @@ https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="台湾频道",TVBS欢乐
+https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
+#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="台湾频道",TVBS欢乐
+http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv068
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
@@ -547,8 +551,6 @@ https://8.fast.hidns.vip/163189/lhox
 https://cdn3.indevs.in/stream/live/typd/
 #EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
 https://cdn3.indevs.in/stream/live/ccm/
-#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="台湾频道",TVBS欢乐
-http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv068
 #EXTINF:-1 tvg-name="中天亚洲" tvg-id="中天亚洲" group-title="台湾频道",中天亚洲
 http://194.147.100.152/jsy/p3.php/?id=twMZoDpMXCg3S7IXKeu89w&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
 #EXTINF:-1 tvg-name="纬来体育" tvg-id="纬来体育" group-title="台湾频道",纬来体育
@@ -565,3 +567,77 @@ https://live.catvod.com/live.php?id=videolandyule
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
 #EXTINF:-1 tvg-name="靖天戏剧" tvg-id="靖天戏剧" group-title="台湾频道",靖天戏剧
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
+#EXTINF:-1 tvg-name="星卫娱乐" tvg-id="星卫娱乐" group-title="台湾频道",星卫娱乐
+https://live.metshop.top/douyu/9403712
+#EXTINF:-1 tvg-name="NHK World 日本" tvg-id="NHK World 日本" group-title="官方直播源",NHK World 日本
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-name="DW 英语" tvg-id="DW 英语" group-title="官方直播源",DW 英语
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 tvg-name="DW 阿拉伯语" tvg-id="DW 阿拉伯语" group-title="官方直播源",DW 阿拉伯语
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+#EXTINF:-1 tvg-name="DW 西班牙语" tvg-id="DW 西班牙语" group-title="官方直播源",DW 西班牙语
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-name="DW 俄语" tvg-id="DW 俄语" group-title="官方直播源",DW 俄语
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 tvg-name="France 24 英语" tvg-id="France 24 英语" group-title="官方直播源",France 24 英语
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
+#EXTINF:-1 tvg-name="France 24 法语" tvg-id="France 24 法语" group-title="官方直播源",France 24 法语
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8
+#EXTINF:-1 tvg-name="France 24 阿拉伯语" tvg-id="France 24 阿拉伯语" group-title="官方直播源",France 24 阿拉伯语
+https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_2300.m3u8
+#EXTINF:-1 tvg-name="France 24 西班牙语" tvg-id="France 24 西班牙语" group-title="官方直播源",France 24 西班牙语
+https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_2300.m3u8
+#EXTINF:-1 tvg-name="Euronews 英语" tvg-id="Euronews 英语" group-title="官方直播源",Euronews 英语
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 tvg-name="Euronews 法语" tvg-id="Euronews 法语" group-title="官方直播源",Euronews 法语
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+#EXTINF:-1 tvg-name="Euronews 德语" tvg-id="Euronews 德语" group-title="官方直播源",Euronews 德语
+https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
+#EXTINF:-1 tvg-name="Euronews 西班牙语" tvg-id="Euronews 西班牙语" group-title="官方直播源",Euronews 西班牙语
+https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+#EXTINF:-1 tvg-name="Africanews 英语" tvg-id="Africanews 英语" group-title="官方直播源",Africanews 英语
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-name="半岛电视台 英语" tvg-id="半岛电视台 英语" group-title="官方直播源",半岛电视台 英语
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-name="半岛电视台 阿拉伯语" tvg-id="半岛电视台 阿拉伯语" group-title="官方直播源",半岛电视台 阿拉伯语
+https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
+#EXTINF:-1 tvg-name="阿里郎TV 韩国" tvg-id="阿里郎TV 韩国" group-title="官方直播源",阿里郎TV 韩国
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="阿里郎UN" tvg-id="阿里郎UN" group-title="官方直播源",阿里郎UN
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TRT World 土耳其" tvg-id="TRT World 土耳其" group-title="官方直播源",TRT World 土耳其
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Türk" tvg-id="TRT Türk" group-title="官方直播源",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Haber" tvg-id="TRT Haber" group-title="官方直播源",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TRT Arabi" tvg-id="TRT Arabi" group-title="官方直播源",TRT Arabi
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="CNA 新加坡" tvg-id="CNA 新加坡" group-title="官方直播源",CNA 新加坡
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-name="CNA Originals" tvg-id="CNA Originals" group-title="官方直播源",CNA Originals
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="ABC News 澳大利亚" tvg-id="ABC News 澳大利亚" group-title="官方直播源",ABC News 澳大利亚
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-name="CBC News 加拿大" tvg-id="CBC News 加拿大" group-title="官方直播源",CBC News 加拿大
+https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-name="VOA TV 非洲" tvg-id="VOA TV 非洲" group-title="官方直播源",VOA TV 非洲
+https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
+#EXTINF:-1 tvg-name="Tagesschau 24 德国" tvg-id="Tagesschau 24 德国" group-title="官方直播源",Tagesschau 24 德国
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-name="TV5Monde 法国" tvg-id="TV5Monde 法国" group-title="官方直播源",TV5Monde 法国
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
+#EXTINF:-1 tvg-name="CNN International" tvg-id="CNN International" group-title="官方直播源",CNN International
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-name="NBC News NOW" tvg-id="NBC News NOW" group-title="官方直播源",NBC News NOW
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+#EXTINF:-1 tvg-name="Scripps News" tvg-id="Scripps News" group-title="官方直播源",Scripps News
+https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-name="LiveNOW from FOX" tvg-id="LiveNOW from FOX" group-title="官方直播源",LiveNOW from FOX
+https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-name="Fox Weather" tvg-id="Fox Weather" group-title="官方直播源",Fox Weather
+https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-name="香港电台31" tvg-id="香港电台31" group-title="官方直播源",香港电台31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-name="原视 TITV 台湾" tvg-id="原视 TITV 台湾" group-title="官方直播源",原视 TITV 台湾
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
