@@ -401,8 +401,6 @@ https://live.chinalife-p.com.cn/live/V4mzYJLojFgcPxSYjTHec3D5l9m1oBKUkS70mge3JSw
 https://shipinbofang.trawe.cn/live/kapc0I17vi5SAdlxEQ4YMDyTxgkT7NjCmMgr7nEp4cha2SuXwA6cEANeSlG9JbX.flv
 #EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="港台频道",凤凰中文
 http://yjql-pull.ksc-test.com/live/dqm9dhvsavqrz3yc.flv
-#EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="港台频道",凤凰中文
-http://83dalshocjcy.gzstv.com/live/FlrRDstanZuxbHgKexuG1AiDgsKcAm.flv
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" group-title="港台频道",凤凰资讯
 http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" group-title="港台频道",凤凰资讯
@@ -431,10 +429,6 @@ http://yjql-pull.ksc-test.com/live/cbak2esvvfaqn2nq.flv
 https://play1.hebitt.com/live/FC-Iv4KVVGD6NPM9rezTWOdWp6JPJQbUjrLhXzToTEq76FVKGKonomzIPh50y2lXuagmtrUUe7KIzt3gxgK.flv
 #EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="港台频道",翡翠台
 https://play.ynjtt.com/live/QsjH90MWo89UJ4sZ5ZzV5nq8YePLVtQJJ2KCPA4DgzLDfKt7OXKvjUNzskZ8iMX.flv
-#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="港台频道",翡翠台
-https://live.chinalife-p.com.cn/live/sO1HoD85tcwDgYlaazA1yuI8DmVNm1XvL3Gx6UNRGw9oh8HHdhbm2fQZBgwMYsc.flv
-#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="港台频道",翡翠台
-https://shipinbofang.trawe.cn/live/ZitSnIaeG1QiFnC9B8IN3Yv7TfmsrIzeYenU4w3qaOrGHPBPUxGpKaPXOSAqakEZ.flv
 #EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
 https://play1.hebitt.com/live/MZ-LKHLpKcElfh2fWvcaXQ9DxHOdVKjTyEOL11TAGarkulYqIJH7C7iAJo5Oybi6X7MJvxQdZV1wLiVeIfF.flv
 #EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
@@ -688,9 +682,9 @@ https://cc.123.rr.kg/163189/as
 #EXTINF:-1 tvg-name="澳视卫星" tvg-id="澳视卫星" group-title="港台频道",澳视卫星
 https://cdn6.cc.cd/163189/as
 #EXTINF:-1 tvg-name="台视" tvg-id="台视" group-title="台湾频道",台视
-https://dispatch.ulivetv.net/v/live/cl7c6o644t6o.m3u8?stream_id=cl7c6o644t6o&timestamp=1686875823&rand=X9vAuBnckG&uuid=9b647b3816b2a66a&from=web&sign=9667cf9738cb51bdf651859772ad8766
-#EXTINF:-1 tvg-name="台视" tvg-id="台视" group-title="台湾频道",台视
 https://pull-l3-cny.douyincdn.com/live/fe2845fcc7cff705506676af7bd0a48c.m3u8
+#EXTINF:-1 tvg-name="台视" tvg-id="台视" group-title="台湾频道",台视
+https://dispatch.ulivetv.net/v/live/cl7c6o644t6o.m3u8?stream_id=cl7c6o644t6o&timestamp=1686875823&rand=X9vAuBnckG&uuid=9b647b3816b2a66a&from=web&sign=9667cf9738cb51bdf651859772ad8766
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
 https://pull-l3-cny.douyincdn.com/live/40fb8a9a0b7908ed4a16f401d382d2e0.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
@@ -868,9 +862,9 @@ https://dispatch.ulivetv.net/v/live/cl7cs387s6v4.m3u8?stream_id=cl7cs387s6v4&tim
 #EXTINF:-1 tvg-name="卫视电影台" tvg-id="卫视电影台" group-title="台湾频道",卫视电影台
 https://dispatch.ulivetv.net/v/live/cl7cjf5jgs00.m3u8?stream_id=cl7cjf5jgs00&timestamp=1686881126&rand=DlsgeUBs5O&uuid=9b647b3816b2a66a&from=web&sign=c53bf93ea4393c88758a20d29c832b81
 #EXTINF:-1 tvg-name="龙祥电影台" tvg-id="龙祥电影台" group-title="台湾频道",龙祥电影台
-https://dispatch.ulivetv.net/v/live/cl7cjqrlyzeo.m3u8?stream_id=cl7cjqrlyzeo&timestamp=1686878373&rand=7AYftgWmTO&uuid=9b647b3816b2a66a&from=web&sign=f40802a3acbf552fd6a6c48130e1bf80
-#EXTINF:-1 tvg-name="龙祥电影台" tvg-id="龙祥电影台" group-title="台湾频道",龙祥电影台
 http://pull-l3-cny.douyincdn.com/third/stream-c32278dece9f79334a2a878aaa730e95.m3u8
+#EXTINF:-1 tvg-name="龙祥电影台" tvg-id="龙祥电影台" group-title="台湾频道",龙祥电影台
+https://dispatch.ulivetv.net/v/live/cl7cjqrlyzeo.m3u8?stream_id=cl7cjqrlyzeo&timestamp=1686878373&rand=7AYftgWmTO&uuid=9b647b3816b2a66a&from=web&sign=f40802a3acbf552fd6a6c48130e1bf80
 #EXTINF:-1 tvg-name="天映频道" tvg-id="天映频道" group-title="台湾频道",天映频道
 http://pull-l3-cny.douyincdn.com/third/stream-4480903e93e7bf6ddde637e903c423a0.m3u8
 #EXTINF:-1 tvg-name="天映频道" tvg-id="天映频道" group-title="台湾频道",天映频道
