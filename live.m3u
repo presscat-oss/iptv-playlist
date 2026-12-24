@@ -88,9 +88,9 @@ http://bobohome.ignorelist.com:20247/migu?id=673168223.m3u8
 #EXTINF:-1 tvg-name="CCTV16" tvg-id="CCTV16" group-title="央视频道",CCTV16
 http://74.91.26.218:82/live/cctv16hd.m3u8
 #EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
-https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
 https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
+https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
 http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-name="CCTV17" tvg-id="CCTV17" group-title="央视频道",CCTV17
@@ -128,11 +128,11 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02O
 #EXTINF:-1 tvg-name="湖南卫视" tvg-id="湖南卫视" group-title="卫视频道",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
 #EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-id="浙江卫视" group-title="卫视频道",浙江卫视
@@ -198,8 +198,6 @@ http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221227410/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-id="辽宁卫视" group-title="卫视频道",辽宁卫视
 http://bobohome.ignorelist.com:20247/migu?id=630291707.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
-https://idclive.hljtv.com:4430/live/hljws_own.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-id="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 http://bobohome.ignorelist.com:20247/migu?id=738906901.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" tvg-id="吉林卫视" group-title="卫视频道",吉林卫视
 http://bobohome.ignorelist.com:20247/migu?id=947472500.m3u8
@@ -212,9 +210,9 @@ http://bobohome.ignorelist.com:20247/migu?id=790187291.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" tvg-id="湖北卫视" group-title="卫视频道",湖北卫视
 http://bobohome.ignorelist.com:20247/migu?id=947472496.m3u8
 #EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" group-title="卫视频道",江西卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" group-title="卫视频道",江西卫视
 https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" group-title="卫视频道",江西卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" group-title="卫视频道",江西卫视
 http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8
 #EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" group-title="卫视频道",江西卫视
@@ -274,17 +272,15 @@ http://112.25.48.68/live/program/live/sxws/1300000/mnf.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" tvg-id="陕西卫视" group-title="卫视频道",陕西卫视
 http://bobohome.ignorelist.com:20247/migu?id=738910838.m3u8
 #EXTINF:-1 tvg-name="山西卫视" tvg-id="山西卫视" group-title="卫视频道",山西卫视
-http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="山西卫视" tvg-id="山西卫视" group-title="卫视频道",山西卫视
 https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="山西卫视" tvg-id="山西卫视" group-title="卫视频道",山西卫视
-https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
 https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
-https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
 http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" group-title="卫视频道",宁夏卫视
@@ -300,11 +296,11 @@ http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8
 #EXTINF:-1 tvg-name="青海卫视" tvg-id="青海卫视" group-title="卫视频道",青海卫视
 http://bobohome.ignorelist.com:20247/migu?id=947472506.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
-http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
 https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
-https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
 http://1.24.190.98:10080/hls/39/index.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" group-title="卫视频道",内蒙古卫视
@@ -320,9 +316,9 @@ http://183.207.248.71/cntv/live1/xinjiangstv/xinjiangstv
 #EXTINF:-1 tvg-name="新疆卫视" tvg-id="新疆卫视" group-title="卫视频道",新疆卫视
 http://183.207.248.71/gitv/live1/G_XINJIANG/G_XINJIANG
 #EXTINF:-1 tvg-name="西藏卫视" tvg-id="西藏卫视" group-title="卫视频道",西藏卫视
-http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="西藏卫视" tvg-id="西藏卫视" group-title="卫视频道",西藏卫视
 https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 tvg-name="西藏卫视" tvg-id="西藏卫视" group-title="卫视频道",西藏卫视
+http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="西藏卫视" tvg-id="西藏卫视" group-title="卫视频道",西藏卫视
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" tvg-id="西藏卫视" group-title="卫视频道",西藏卫视
@@ -376,9 +372,9 @@ http://bobohome.ignorelist.com:20247/migu?id=968553190.m3u8
 #EXTINF:-1 tvg-name="延边2" tvg-id="延边2" group-title="吉林本地",延边2
 http://stream5.jlntv.cn/wq/playlist.m3u8
 #EXTINF:-1 tvg-name="敦化一套" tvg-id="敦化一套" group-title="吉林本地",敦化一套
-http://stream8.jlntv.cn/dhtv/playlist.m3u8
-#EXTINF:-1 tvg-name="敦化一套" tvg-id="敦化一套" group-title="吉林本地",敦化一套
 http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild
+#EXTINF:-1 tvg-name="敦化一套" tvg-id="敦化一套" group-title="吉林本地",敦化一套
+http://stream8.jlntv.cn/dhtv/playlist.m3u8
 #EXTINF:-1 tvg-name="白山公共" tvg-id="白山公共" group-title="吉林本地",白山公共
 http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
 #EXTINF:-1 tvg-name="通化县" tvg-id="通化县" group-title="吉林本地",通化县
@@ -419,6 +415,10 @@ https://cc.123.rr.kg/163189/tvbxh
 https://cdn6.cc.cd/163189/tvbxh
 #EXTINF:-1 tvg-name="TVB星河" tvg-id="TVB星河" group-title="港台频道",TVB星河
 https://10.fast.hidns.vip/163189/xinghe/
+#EXTINF:-1 tvg-name="TVB星河" tvg-id="TVB星河" group-title="港台频道",TVB星河
+http://r.jdshipin.com/sXuuD
+#EXTINF:-1 tvg-name="TVB星河" tvg-id="TVB星河" group-title="港台频道",TVB星河
+http://r.jdshipin.com/Voac4
 #EXTINF:-1 tvg-name="TVB生活台" tvg-id="TVB生活台" group-title="港台频道",TVB生活台
 https://shipinbofang.trawe.cn/live/3goSUXbP68PV8k0Rsmcpjcb96ydGCsa9WZDcSrIn3XSxDjioql3CRYWw163H2Z.flv
 #EXTINF:-1 tvg-name="TVB生活台" tvg-id="TVB生活台" group-title="港台频道",TVB生活台
@@ -499,6 +499,8 @@ http://pl1463.uwiqjp.cn/live/cx_yrATFtlacNalxi4GzvNXgKeXwaAbd04t.flv
 http://agora-play.huiliu.net/live/jfszgc7tg77z337y.flv
 #EXTINF:-1 tvg-name="now星影台" tvg-id="now星影台" group-title="港台频道",now星影台
 http://62.210.89.250:24696/?id=d9acd92716c918d6
+#EXTINF:-1 tvg-name="now星影台" tvg-id="now星影台" group-title="港台频道",now星影台
+http://bak.dou.ddns-ip.net/api.php?n=cctvxxx&id=KqOtof&tk=4U04NDOE13ra
 #EXTINF:-1 tvg-name="nowPrime" tvg-id="nowPrime" group-title="港台频道",nowPrime
 http://83dalshocjcy.gzstv.com/live/A1dFLUIRdxFIGLZNSSobpYVlGqY32P.flv
 #EXTINF:-1 tvg-name="nowPrime" tvg-id="nowPrime" group-title="港台频道",nowPrime
@@ -511,6 +513,8 @@ http://62.210.89.250:24696/?id=41b23c983cc47833
 http://agora-play.huiliu.net/live/tgm4ragfb5dhusqv.flv
 #EXTINF:-1 tvg-name="now华剧台" tvg-id="now华剧台" group-title="港台频道",now华剧台
 http://83dalshocjcy.gzstv.com/live/1Oo73xYrfpxhkm5AWCjLwX3IUq0Mtd.flv
+#EXTINF:-1 tvg-name="now剧集台" tvg-id="now剧集台" group-title="港台频道",now剧集台
+https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
 #EXTINF:-1 tvg-name="now剧集台" tvg-id="now剧集台" group-title="港台频道",now剧集台
 http://rtmp-rh.yuhangmall.com/live/5d4c22908d56e0df0b5a71f2b15250e1.flv
 #EXTINF:-1 tvg-name="now剧集台" tvg-id="now剧集台" group-title="港台频道",now剧集台
@@ -539,8 +543,18 @@ https://pull-mpeg-hs-cny-f5.douyincdn.com/live/32-1CBU9w9Wj1S0cEYDPyjXobJeLBQpl2
 https://play1.hebitt.com/live/RK33-rPSRXaKVZ27Emw9oEhJEohAvbnIrjBZfGimrhi4W8PLyQOWd5EDgbXbU8ek4FTc0RP7sZ0M0bRt0A3Uf.flv
 #EXTINF:-1 tvg-name="RTHK33" tvg-id="RTHK33" group-title="港台频道",RTHK33
 https://live.chinalife-p.com.cn/live/t49nidhUOa7D31dpcpBJ00Bi1FYCuKfZWpaeU3G5h3Rvb2MunxBJPIiwUS3YXq.flv
+#EXTINF:-1 tvg-name="RTHK33" tvg-id="RTHK33" group-title="港台频道",RTHK33
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709494.m3u8
+#EXTINF:-1 tvg-name="RTHK33" tvg-id="RTHK33" group-title="港台频道",RTHK33
+https://cdn.qd.je/163189/rthk33
+#EXTINF:-1 tvg-name="RTHK33" tvg-id="RTHK33" group-title="港台频道",RTHK33
+https://livepull.hellohakka.cn/live/ch_zonghe.m3u8
+#EXTINF:-1 tvg-name="RTHK33" tvg-id="RTHK33" group-title="港台频道",RTHK33
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream05/streamPlaylist.m3u8
 #EXTINF:-1 tvg-name="RTHK34" tvg-id="RTHK34" group-title="港台频道",RTHK34
 https://play1.hebitt.com/live/RK34-ab2gp2yrA2yqwLvGNOt81qpLDRyPb3MtH69EIwuDLk6lVatkJ0ojUeBqfY0Dv5KWHfD5gfmvOOD0lOVu.flv
+#EXTINF:-1 tvg-name="RTHK34" tvg-id="RTHK34" group-title="港台频道",RTHK34
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-id="HBO" group-title="港台频道",HBO
 http://agora-play.huiliu.net/live/xtagzgbqgejyrftm.flv
 #EXTINF:-1 tvg-name="HBO" tvg-id="HBO" group-title="港台频道",HBO
@@ -563,10 +577,22 @@ http://yjql-pull.ksc-test.com/live/qqps5w99yrgn76fs.flv
 https://live.chinalife-p.com.cn/live/D0PFse7KReqcmZVbcATiVUQ7qgRucPyPbxDfUIdTKG4C0xwjMv29nApCZasXwSF.flv
 #EXTINF:-1 tvg-name="Animax" tvg-id="Animax" group-title="港台频道",Animax
 http://yjql-pull.ksc-test.com/live/55273dt49kwqj9fa.flv
+#EXTINF:-1 tvg-name="Animax" tvg-id="Animax" group-title="港台频道",Animax
+https://tv123.cc.cd/live.php?ch=1359&sid=01d3b5126a0f9f9ceacf11f6b1859bcf&exp=1797966654&sig=28566e2f3ee8bcc806d4daf2cbd5ff2cd6a62e0a351d09dd1797fe3b7d4997bc
 #EXTINF:-1 tvg-name="MySports3" tvg-id="MySports3" group-title="港台频道",MySports3
 https://live.chinalife-p.com.cn/live/AibDxA2PLBf0hAM0LtfUZL9WYTtjv2o258ozdHeXLLVmv4cfjw8f0ry1mLrsb.flv
-#EXTINF:-1 tvg-name="美亚电影台（抖音源）" tvg-id="美亚电影台（抖音源）" group-title="港台频道",美亚电影台（抖音源）
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/HKTV_MY13359.flv
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+http://62.210.89.250:24696/?id=52a580a5b6eecabd
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+https://live.tvfix.org/live/mydy/index.m3u8
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+http://php.jdshipin.com:8880/smt.php?id=meiyamovie_twn
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+http://74.91.26.218:82/live/mydy.m3u8
 #EXTINF:-1 tvg-name="澳门莲花" tvg-id="澳门莲花" group-title="港台频道",澳门莲花
 https://cc.123.rr.kg/163189/amlh
 #EXTINF:-1 tvg-name="澳门莲花" tvg-id="澳门莲花" group-title="港台频道",澳门莲花
@@ -587,28 +613,90 @@ https://cdn6.cc.cd/163189/asam
 https://cc.123.rr.kg/163189/as
 #EXTINF:-1 tvg-name="澳视卫星" tvg-id="澳视卫星" group-title="港台频道",澳视卫星
 https://cdn6.cc.cd/163189/as
+#EXTINF:-1 tvg-name="香港卫视" tvg-id="香港卫视" group-title="港台频道",香港卫视
+http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+#EXTINF:-1 tvg-name="香港卫视" tvg-id="香港卫视" group-title="港台频道",香港卫视
+http://101.35.240.114:88/live.php?id=香港卫视
+#EXTINF:-1 tvg-name="香港卫视" tvg-id="香港卫视" group-title="港台频道",香港卫视
+http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+#EXTINF:-1 tvg-name="香港卫视" tvg-id="香港卫视" group-title="港台频道",香港卫视
+https://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
+#EXTINF:-1 tvg-name="香港卫视" tvg-id="香港卫视" group-title="港台频道",香港卫视
+https://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8?hls_ctx=8o89406w
+#EXTINF:-1 tvg-name="香港卫视" tvg-id="香港卫视" group-title="港台频道",香港卫视
+https://hkstv.tv/webcast/livestream/mutfysrq/playlist.m3u8?hls_ctx=0038i366
+#EXTINF:-1 tvg-name="J2" tvg-id="J2" group-title="港台频道",J2
+http://api.kkitv.itv888.vip:8080/streams/48uxa7dlbga/index.m3u8
+#EXTINF:-1 tvg-name="J2" tvg-id="J2" group-title="港台频道",J2
+https://hls-gateway.vpstv.net/streams/476932.m3u8
+#EXTINF:-1 tvg-name="J2" tvg-id="J2" group-title="港台频道",J2
+http://fm1077.serv00.net/Smart.php?id=j2_twn
 #EXTINF:-1 tvg-name="中天新闻（抖音源）" tvg-id="中天新闻（抖音源）" group-title="台湾频道",中天新闻（抖音源）
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+#EXTINF:-1 tvg-name="寰宇新闻（抖音源）" tvg-id="寰宇新闻（抖音源）" group-title="台湾频道",寰宇新闻（抖音源）
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8#http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-name="民视新闻" tvg-id="民视新闻" group-title="台湾频道",民视新闻
 http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
-#EXTINF:-1 tvg-name="民视影剧" tvg-id="民视影剧" group-title="台湾频道",民视影剧
-https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
+https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
+http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
+http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
+http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8?
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
+http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
+http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
+http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-name="东森综合" tvg-id="东森综合" group-title="台湾频道",东森综合
+https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
+#EXTINF:-1 tvg-name="东森综合" tvg-id="东森综合" group-title="台湾频道",东森综合
+http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="东森超视" tvg-id="东森超视" group-title="台湾频道",东森超视
+http://38.64.72.148/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="东森超视" tvg-id="东森超视" group-title="台湾频道",东森超视
+http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
+#EXTINF:-1 tvg-name="东森超视" tvg-id="东森超视" group-title="台湾频道",东森超视
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 tvg-name="东森戏剧" tvg-id="东森戏剧" group-title="台湾频道",东森戏剧
 https://smt.1678520.xyz/163189/dsxj
+#EXTINF:-1 tvg-name="东森电影" tvg-id="东森电影" group-title="台湾频道",东森电影
+https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+#EXTINF:-1 tvg-name="东森电影" tvg-id="东森电影" group-title="台湾频道",东森电影
+http://cdn5.163189.xyz/163189/dsdy
+#EXTINF:-1 tvg-name="三立新闻" tvg-id="三立新闻" group-title="台湾频道",三立新闻
+https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
-#EXTINF:-1 tvg-name="靖天电影" tvg-id="靖天电影" group-title="台湾频道",靖天电影
-https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+#EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
+http://cdn5.163189.xyz/163189/wldy
+#EXTINF:-1 tvg-name="靖天资讯" tvg-id="靖天资讯" group-title="台湾频道",靖天资讯
+https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
+#EXTINF:-1 tvg-name="靖天资讯" tvg-id="靖天资讯" group-title="台湾频道",靖天资讯
+http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv065
 #EXTINF:-1 tvg-name="龙华电影" tvg-id="龙华电影" group-title="台湾频道",龙华电影
 https://8.fast.hidns.vip/163189/lhdy
+#EXTINF:-1 tvg-name="龙华电影" tvg-id="龙华电影" group-title="台湾频道",龙华电影
+http://bak.dou.ddns-ip.net/api.php?n=xxxtw&id=ZcFnhW&tk=SLK5QjnsRiya
+#EXTINF:-1 tvg-name="龙华电影" tvg-id="龙华电影" group-title="台湾频道",龙华电影
+http://cdn5.163189.xyz/163189/lhdy
 #EXTINF:-1 tvg-name="龙华经典" tvg-id="龙华经典" group-title="台湾频道",龙华经典
 https://8.fast.hidns.vip/163189/lhjd
 #EXTINF:-1 tvg-name="龙华日韩" tvg-id="龙华日韩" group-title="台湾频道",龙华日韩
 https://8.fast.hidns.vip/163189/lhrh
+#EXTINF:-1 tvg-name="龙华日韩" tvg-id="龙华日韩" group-title="台湾频道",龙华日韩
+http://cdn5.163189.xyz/163189/lhrh
 #EXTINF:-1 tvg-name="龙华洋片" tvg-id="龙华洋片" group-title="台湾频道",龙华洋片
 https://8.fast.hidns.vip/163189/lhyp
 #EXTINF:-1 tvg-name="龙华戏剧" tvg-id="龙华戏剧" group-title="台湾频道",龙华戏剧
@@ -621,3 +709,19 @@ https://8.fast.hidns.vip/163189/lhox
 https://cdn3.indevs.in/stream/live/typd/
 #EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
 https://cdn3.indevs.in/stream/live/ccm/
+#EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="台湾频道",中视
+http://37.27.111.214:8080/live/7/hls.m3u8
+#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="台湾频道",TVBS欢乐
+http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv068
+#EXTINF:-1 tvg-name="三立戏剧" tvg-id="三立戏剧" group-title="台湾频道",三立戏剧
+http://61.221.215.25:8800/hls/41/index.m3u8
+#EXTINF:-1 tvg-name="中天亚洲" tvg-id="中天亚洲" group-title="台湾频道",中天亚洲
+http://194.147.100.152/jsy/p3.php/?id=twMZoDpMXCg3S7IXKeu89w&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
+#EXTINF:-1 tvg-name="纬来体育" tvg-id="纬来体育" group-title="台湾频道",纬来体育
+http://cdn5.163189.xyz/163189/wlty
+#EXTINF:-1 tvg-name="纬来育乐" tvg-id="纬来育乐" group-title="台湾频道",纬来育乐
+https://live.catvod.com/live.php?id=videolandyule
+#EXTINF:-1 tvg-name="靖天映画" tvg-id="靖天映画" group-title="台湾频道",靖天映画
+http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
+#EXTINF:-1 tvg-name="靖天戏剧" tvg-id="靖天戏剧" group-title="台湾频道",靖天戏剧
+http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
