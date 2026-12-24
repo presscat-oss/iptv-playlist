@@ -197,6 +197,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KAKU/G_KAKU.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XUANDONG/G_XUANDONG.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" tvg-id="金鹰卡通" group-title="少儿频道",金鹰卡通（银河源）
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
+#EXTINF:-1 tvg-name="优漫卡通" tvg-id="优漫卡通" group-title="少儿频道",优漫卡通（银河源）
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YOUMAN/G_YOUMAN.m3u8
 #EXTINF:-1 tvg-name="江苏体育" tvg-id="江苏体育" group-title="地方频道",江苏体育（银河源）
 http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY
 #EXTINF:-1 tvg-name="江苏公共" tvg-id="江苏公共" group-title="地方频道",江苏公共（银河源）
@@ -252,7 +254,7 @@ http://ali-sgp-hlspull.snackvideo.in/live/418c7c3a22aa6eede779fec08654145a.flv
 #EXTINF:-1 tvg-name="TVB生活台" tvg-id="TVB生活台" group-title="港台频道",TVB生活台
 http://62.210.89.250:24696/?id=22e9fb8f0459e0bb
 #EXTINF:-1 tvg-name="ViuTV" tvg-id="ViuTV" group-title="港台频道",ViuTV（抖音源）
-https://pull-mpeg-hs-cny-f5.douyincdn.com/live/viu-fQEGE1dq0SJMpzsX0qxBBI4YqUMc1wnzqi7a8PtWDim0KyjNvaDFJ7x57EHZasmOcfkzpn8BitYyb7HJ.flv
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" group-title="港台频道",ViuTVsix（抖音源）
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 #EXTINF:-1 tvg-name="HOYTV" tvg-id="HOYTV" group-title="港台频道",HOYTV（抖音源）
@@ -479,10 +481,6 @@ https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="台湾频道",TVBS欢乐
-https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
-#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="台湾频道",TVBS欢乐
-http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv068
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
@@ -519,6 +517,8 @@ https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 #EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
 http://cdn5.163189.xyz/163189/wldy
+#EXTINF:-1 tvg-name="靖天电影" tvg-id="靖天电影" group-title="台湾频道",靖天电影
+https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 #EXTINF:-1 tvg-name="靖天资讯" tvg-id="靖天资讯" group-title="台湾频道",靖天资讯
 https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
 #EXTINF:-1 tvg-name="靖天资讯" tvg-id="靖天资讯" group-title="台湾频道",靖天资讯
@@ -547,6 +547,8 @@ https://8.fast.hidns.vip/163189/lhox
 https://cdn3.indevs.in/stream/live/typd/
 #EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
 https://cdn3.indevs.in/stream/live/ccm/
+#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="台湾频道",TVBS欢乐
+http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv068
 #EXTINF:-1 tvg-name="中天亚洲" tvg-id="中天亚洲" group-title="台湾频道",中天亚洲
 http://194.147.100.152/jsy/p3.php/?id=twMZoDpMXCg3S7IXKeu89w&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
 #EXTINF:-1 tvg-name="纬来体育" tvg-id="纬来体育" group-title="台湾频道",纬来体育
@@ -563,5 +565,3 @@ https://live.catvod.com/live.php?id=videolandyule
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
 #EXTINF:-1 tvg-name="靖天戏剧" tvg-id="靖天戏剧" group-title="台湾频道",靖天戏剧
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
-#EXTINF:-1 tvg-name="星卫娱乐" tvg-id="星卫娱乐" group-title="台湾频道",星卫娱乐
-https://live.metshop.top/douyu/9403712
