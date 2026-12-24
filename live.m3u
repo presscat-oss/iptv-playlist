@@ -443,8 +443,6 @@ https://play.ynjtt.com/live/KdaC8rqekvchmwH5p7YKa6kxXLv3fHDGBvRkOVr75hiGI8RQIw8F
 https://live.chinalife-p.com.cn/live/sKlVaZi4Joedb4QjARkvRA10Q2lJrJBM1V3t3ATtLtiUMumphtQtmoIC2qRdSGEP.flv
 #EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
 https://shipinbofang.trawe.cn/live/GNYrzcol15PL0IWvzoYCSky72urXYlovt2s7ZijXdCoToyrb2ORhxloTfbwxvbd.flv
-#EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="港台频道",明珠台
-http://62.210.89.250:24696/?id=eb592293f9b52038
 #EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="港台频道",TVBPlus
 https://play1.hebitt.com/live/TVB-VuJWujAMCVTFexS4yVJRC3o6y4k3KcmkUJop0kzmBoHZqaWgumMZ7fDSXLu82jh5Kda6K5h3uu4UgPM0.flv
 #EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="港台频道",TVBPlus
@@ -662,6 +660,12 @@ http://yjql-pull.ksc-test.com/live/55273dt49kwqj9fa.flv
 #EXTINF:-1 tvg-name="MySports3" tvg-id="MySports3" group-title="港台频道",MySports3
 https://live.chinalife-p.com.cn/live/AibDxA2PLBf0hAM0LtfUZL9WYTtjv2o258ozdHeXLLVmv4cfjw8f0ry1mLrsb.flv
 #EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+https://dispatch.ulivetv.net/v/live/cl7cpvwwclog.m3u8?stream_id=cl7cpvwwclog&timestamp=1686872626&rand=EdaOaUXQZW&uuid=9b647b3816b2a66a&from=web&sign=74d773f19197716240613b79354c795e
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+http://62.210.89.250:24696/?id=52a580a5b6eecabd
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
+https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="港台频道",美亚电影台
 http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
 #EXTINF:-1 tvg-name="澳门莲花" tvg-id="澳门莲花" group-title="港台频道",澳门莲花
 https://cc.123.rr.kg/163189/amlh
@@ -683,12 +687,28 @@ https://cdn6.cc.cd/163189/asam
 https://cc.123.rr.kg/163189/as
 #EXTINF:-1 tvg-name="澳视卫星" tvg-id="澳视卫星" group-title="港台频道",澳视卫星
 https://cdn6.cc.cd/163189/as
+#EXTINF:-1 tvg-name="台视" tvg-id="台视" group-title="台湾频道",台视
+https://dispatch.ulivetv.net/v/live/cl7c6o644t6o.m3u8?stream_id=cl7c6o644t6o&timestamp=1686875823&rand=X9vAuBnckG&uuid=9b647b3816b2a66a&from=web&sign=9667cf9738cb51bdf651859772ad8766
+#EXTINF:-1 tvg-name="台视" tvg-id="台视" group-title="台湾频道",台视
+https://pull-l3-cny.douyincdn.com/live/fe2845fcc7cff705506676af7bd0a48c.m3u8
+#EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
+https://pull-l3-cny.douyincdn.com/live/40fb8a9a0b7908ed4a16f401d382d2e0.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8#http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="台湾频道",中视
+https://pull-l3-cny.douyincdn.com/live/83046b685e466342f0af171da991227e.m3u8
+#EXTINF:-1 tvg-name="中视新闻" tvg-id="中视新闻" group-title="台湾频道",中视新闻
+https://pull-l3-cny.douyincdn.com/live/450c6bf01452de19ead0606da74ca939.m3u8
 #EXTINF:-1 tvg-name="中视新闻" tvg-id="中视新闻" group-title="台湾频道",中视新闻
 http://50.7.218.42:8278/ca73a13c37/playlist.m3u8?tid=mee3f06f682eb&ct=18335&tsum=7491cceca17c1e2af05824583855f8bd
+#EXTINF:-1 tvg-name="公视" tvg-id="公视" group-title="台湾频道",公视
+https://dispatch.ulivetv.net/v/live/cg0hhu6qlpz4.m3u8?stream_id=cg0hhu6qlpz4&timestamp=1686874538&rand=OCFWlCBwyp&uuid=9b647b3816b2a66a&from=web&sign=fad2a28a74e7a0e4d86f06fa1fa334e8
+#EXTINF:-1 tvg-name="民视" tvg-id="民视" group-title="台湾频道",民视
+https://pull-l3-cny.douyincdn.com/live/d00dbb6b23ab4d240dbee127d0e818e0.m3u8
+#EXTINF:-1 tvg-name="民视新闻" tvg-id="民视新闻" group-title="台湾频道",民视新闻
+https://pull-l3-cny.douyincdn.com/live/d985b4b5c04078c7f9a4d459dc9948f3.m3u8
 #EXTINF:-1 tvg-name="民视新闻" tvg-id="民视新闻" group-title="台湾频道",民视新闻
 http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
 #EXTINF:-1 tvg-name="民视新闻" tvg-id="民视新闻" group-title="台湾频道",民视新闻
@@ -696,21 +716,39 @@ http://live4play.uk/livehttpplay?channel_id=20097
 #EXTINF:-1 tvg-name="民视影剧" tvg-id="民视影剧" group-title="台湾频道",民视影剧
 https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 #EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
+https://pull-l3-cny.douyincdn.com/live/3ae4dae8f6f0b2e29ee77c44e2c9dc9c.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
 http://38.64.72.148:80/hls/modn/list/4006/chunklist0.m3u8#rtmp://59.124.75.150/sat/tv551
 #EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
 http://61.221.215.25:8800/hls/9/index.m3u8
+#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="台湾频道",TVBS欢乐
+https://pull-l3-cny.douyincdn.com/live/0502faa0f2ecacd2c854947406e203bd.m3u8
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
+http://pull-l3-cny.douyincdn.com/third/stream-9f6ea8b662a55d5fa562ebaeb2880bfc.m3u8
+#EXTINF:-1 tvg-name="东森新闻" tvg-id="东森新闻" group-title="台湾频道",东森新闻
+https://pull-l3-cny.douyincdn.com/live/YesLiveTV-180595d3-c670-4b9f-9b8c-667b4564a736.m3u8?by=yeslivetv_com
+#EXTINF:-1 tvg-name="东森综合" tvg-id="东森综合" group-title="台湾频道",东森综合
+https://dispatch.ulivetv.net/v/live/clecuafija9s.m3u8?stream_id=clecuafija9s&timestamp=1686875277&rand=0OjGvDWsUy&uuid=9b647b3816b2a66a&from=web&sign=964e87fd30076a21e678c95ba8f476f3
 #EXTINF:-1 tvg-name="东森综合" tvg-id="东森综合" group-title="台湾频道",东森综合
 http://live4play.uk/livehttpplay?channel_id=20104
+#EXTINF:-1 tvg-name="东森超视" tvg-id="东森超视" group-title="台湾频道",东森超视
+https://pull-l3-cny.douyincdn.com/live/a801eae15f893ebef9055e32764b8b9f.m3u8
+#EXTINF:-1 tvg-name="东森戏剧" tvg-id="东森戏剧" group-title="台湾频道",东森戏剧
+https://dispatch.ulivetv.net/v/live/cl7caihk7zr4.m3u8?stream_id=cl7caihk7zr4&timestamp=1686876787&rand=hgLebJSsbk&uuid=9b647b3816b2a66a&from=web&sign=6cbddbac8405b44ee8e5d1bb6a179c0f
 #EXTINF:-1 tvg-name="东森戏剧" tvg-id="东森戏剧" group-title="台湾频道",东森戏剧
 http://live4play.uk/livehttpplay?channel_id=20072
 #EXTINF:-1 tvg-name="东森戏剧" tvg-id="东森戏剧" group-title="台湾频道",东森戏剧
 https://smt.1678520.xyz/163189/dsxj
+#EXTINF:-1 tvg-name="东森洋片" tvg-id="东森洋片" group-title="台湾频道",东森洋片
+https://dispatch.ulivetv.net/v/live/cl7cavg498sg.m3u8?stream_id=cl7cavg498sg&timestamp=1686883095&rand=n8GJy8y28r&uuid=9b647b3816b2a66a&from=web&sign=fe320328e0bbb3ce7a7ef2676808756c
 #EXTINF:-1 tvg-name="东森洋片" tvg-id="东森洋片" group-title="台湾频道",东森洋片
 http://120.84.96.29:808/hls/33/index.m3u8
 #EXTINF:-1 tvg-name="东森洋片" tvg-id="东森洋片" group-title="台湾频道",东森洋片
 http://live4play.uk/livehttpplay?channel_id=20080
 #EXTINF:-1 tvg-name="东森洋片" tvg-id="东森洋片" group-title="台湾频道",东森洋片
 https://smt.1678520.xyz/163189/dsyp
+#EXTINF:-1 tvg-name="东森电影" tvg-id="东森电影" group-title="台湾频道",东森电影
+https://dispatch.ulivetv.net/v/live/cl7ca5o7h4n4.m3u8?stream_id=cl7ca5o7h4n4&timestamp=1686876911&rand=IgcIUWZGLM&uuid=9b647b3816b2a66a&from=web&sign=f56efdf971df3189a9b3da0373f15f0b
 #EXTINF:-1 tvg-name="东森电影" tvg-id="东森电影" group-title="台湾频道",东森电影
 http://120.84.96.29:808/hls/32/index.m3u8
 #EXTINF:-1 tvg-name="东森电影" tvg-id="东森电影" group-title="台湾频道",东森电影
@@ -729,8 +767,22 @@ http://61.221.215.25:8800/hls/41/index.m3u8
 http://live4play.uk/livehttpplay?channel_id=12038
 #EXTINF:-1 tvg-name="三立都会" tvg-id="三立都会" group-title="台湾频道",三立都会
 http://live4play.uk/livehttpplay?channel_id=20100
+#EXTINF:-1 tvg-name="中天新闻" tvg-id="中天新闻" group-title="台湾频道",中天新闻
+https://pull-l3-cny.douyincdn.com/live/18a950196dcd7cd158284a553f2ef062.m3u8
+#EXTINF:-1 tvg-name="年代新闻" tvg-id="年代新闻" group-title="台湾频道",年代新闻
+https://pull-l3-cny.douyincdn.com/live/b1adacd836846795873b3090828b7e60.m3u8
+#EXTINF:-1 tvg-name="非凡新闻" tvg-id="非凡新闻" group-title="台湾频道",非凡新闻
+https://dispatch.ulivetv.net/v/live/cl7cc13lsxc0.m3u8?stream_id=cl7cc13lsxc0&timestamp=1686736001&rand=C5ZPCE8qwn&uuid=9b647b3816b2a66a&from=web&sign=795c7efb3edf1e7e5ef4daf09aed09a8
+#EXTINF:-1 tvg-name="寰宇新闻" tvg-id="寰宇新闻" group-title="台湾频道",寰宇新闻
+https://dispatch.ulivetv.net/v/live/cfxws90rpmf4.m3u8?stream_id=cfxws90rpmf4&timestamp=1686880149&rand=dfe2xJdCWe&uuid=9b647b3816b2a66a&from=web&sign=9e2bc5192360cdab7bb22d2a4f3941dd
+#EXTINF:-1 tvg-name="纬来体育" tvg-id="纬来体育" group-title="台湾频道",纬来体育
+https://pull-l3-cny.douyincdn.com/live/d7c7ae6898968139229edf33e1f3fe18.m3u8
 #EXTINF:-1 tvg-name="纬来体育" tvg-id="纬来体育" group-title="台湾频道",纬来体育
 https://smt.1678520.xyz/163189/wlty
+#EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
+https://dispatch.ulivetv.net/v/live/cl7cmdp021mo.m3u8?stream_id=cl7cmdp021mo&timestamp=1686876312&rand=f21V7n6Qhu&uuid=9b647b3816b2a66a&from=web&sign=b6e5040ab850c161acb6d2883b7759dc
+#EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
+https://dispatch.ulivetv.net/v/live/cl7cmdp021mo.m3u8?stream_id=cl7cmdp021mo&timestamp=1686880043&rand=zWgnWP5cev&uuid=9b647b3816b2a66a&from=web&sign=021d8e11959605c57be3777685aeeb83
 #EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 #EXTINF:-1 tvg-name="纬来电影" tvg-id="纬来电影" group-title="台湾频道",纬来电影
@@ -742,7 +794,11 @@ https://smt.1678520.xyz/163189/wlxj
 #EXTINF:-1 tvg-name="纬来精采" tvg-id="纬来精采" group-title="台湾频道",纬来精采
 http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1 tvg-name="八大戏剧" tvg-id="八大戏剧" group-title="台湾频道",八大戏剧
+https://dispatch.ulivetv.net/v/live/cl7ckupkipc0.m3u8?stream_id=cl7ckupkipc0&timestamp=1686877848&rand=oXaD5DD17j&uuid=9b647b3816b2a66a&from=web&sign=e6435ee7dd983dbad8ccef06f46a006c
+#EXTINF:-1 tvg-name="八大戏剧" tvg-id="八大戏剧" group-title="台湾频道",八大戏剧
 http://61.221.215.25:8800/hls/39/index.m3u8
+#EXTINF:-1 tvg-name="靖天电影" tvg-id="靖天电影" group-title="台湾频道",靖天电影
+http://pull-l3-cny.douyincdn.com/third/stream-2ce10c5078ec753f8f50f4c3897e8f76.m3u8
 #EXTINF:-1 tvg-name="靖天电影" tvg-id="靖天电影" group-title="台湾频道",靖天电影
 https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 #EXTINF:-1 tvg-name="靖天电影" tvg-id="靖天电影" group-title="台湾频道",靖天电影
@@ -768,7 +824,11 @@ https://8.fast.hidns.vip/163189/lhjd
 #EXTINF:-1 tvg-name="龙华日韩" tvg-id="龙华日韩" group-title="台湾频道",龙华日韩
 https://8.fast.hidns.vip/163189/lhrh
 #EXTINF:-1 tvg-name="龙华洋片" tvg-id="龙华洋片" group-title="台湾频道",龙华洋片
+https://dispatch.ulivetv.net/v/live/cl7cn6bknxds.m3u8?stream_id=cl7cn6bknxds&timestamp=1686883023&rand=H7pDwmKSsu&uuid=9b647b3816b2a66a&from=web&sign=2dc5187950478ea87879102e2cdfd7f5
+#EXTINF:-1 tvg-name="龙华洋片" tvg-id="龙华洋片" group-title="台湾频道",龙华洋片
 https://8.fast.hidns.vip/163189/lhyp
+#EXTINF:-1 tvg-name="龙华戏剧" tvg-id="龙华戏剧" group-title="台湾频道",龙华戏剧
+https://pull-l3-cny.douyincdn.com/live/414b25ea3ca3456a943f05af749aa878.m3u8
 #EXTINF:-1 tvg-name="龙华戏剧" tvg-id="龙华戏剧" group-title="台湾频道",龙华戏剧
 https://8.fast.hidns.vip/163189/lhxj
 #EXTINF:-1 tvg-name="龙华卡通" tvg-id="龙华卡通" group-title="台湾频道",龙华卡通
@@ -782,7 +842,47 @@ https://cdn12.178.indevs.in/163189/ccyj
 #EXTINF:-1 tvg-name="番薯台" tvg-id="番薯台" group-title="台湾频道",番薯台
 http://61.216.67.119:1935/TWHG/E1/chunklist_w705811302.m3u8
 #EXTINF:-1 tvg-name="影迷数位电影台" tvg-id="影迷数位电影台" group-title="台湾频道",影迷数位电影台
+http://pull-l3-cny.douyincdn.com/third/stream-6ea2b038f2ce633a65f0450895f6679e.m3u8
+#EXTINF:-1 tvg-name="影迷数位电影台" tvg-id="影迷数位电影台" group-title="台湾频道",影迷数位电影台
 https://cdn12.178.indevs.in/163189/ymswdyt
+#EXTINF:-1 tvg-name="TVBS" tvg-id="TVBS" group-title="台湾频道",TVBS
+http://pull-l3-cny.douyincdn.com/third/stream-9f6ea8b662a55d5fa562ebaeb2880bfc.m3u8
+#EXTINF:-1 tvg-name="TVBS" tvg-id="TVBS" group-title="台湾频道",TVBS
+https://pull-l3-cny.douyincdn.com/live/576f851c9d466a7a8fc45e40cbc18381.m3u8
+#EXTINF:-1 tvg-name="TVBS精采" tvg-id="TVBS精采" group-title="台湾频道",TVBS精采
+http://pull-l3-cny.douyincdn.com/third/stream-e6b6ef594c30eb3f3de0fa4ba0ce86e6.m3u8
+#EXTINF:-1 tvg-name="中天综合" tvg-id="中天综合" group-title="台湾频道",中天综合
+http://pull-l3-cny.douyincdn.com/third/stream-5f26752efeee9e0c53cf6b530640ce60.m3u8
+#EXTINF:-1 tvg-name="中天综合" tvg-id="中天综合" group-title="台湾频道",中天综合
+https://dispatch.ulivetv.net/v/live/cg0ifkvu1hhc.m3u8?stream_id=cg0ifkvu1hhc&timestamp=1686877528&rand=k5N0CnWHjJ&uuid=9b647b3816b2a66a&from=web&sign=1aaab7d77e8e848b7b2e70c8e4049dc1
+#EXTINF:-1 tvg-name="三立LIVE" tvg-id="三立LIVE" group-title="台湾频道",三立LIVE
+https://pull-l3-cny.douyincdn.com/live/d61a774c221aca2aa91da6d214f88f0f.m3u8
+#EXTINF:-1 tvg-name="卫视中文台" tvg-id="卫视中文台" group-title="台湾频道",卫视中文台
+https://pull-l3-cny.douyincdn.com/live/678e58f5be1ba4a62fe98ac09a1cccbf.m3u8
+#EXTINF:-1 tvg-name="卫视中文台" tvg-id="卫视中文台" group-title="台湾频道",卫视中文台
+https://dispatch.ulivetv.net/v/live/cl7ciyx4pznk.m3u8?stream_id=cl7ciyx4pznk&timestamp=1686879889&rand=Te6SZFYR9X&uuid=9b647b3816b2a66a&from=web&sign=cc8724808c5b133205952ccadd1b7753
+#EXTINF:-1 tvg-name="星卫电影台" tvg-id="星卫电影台" group-title="台湾频道",星卫电影台
+https://pull-l3-cny.douyincdn.com/live/86d60dc8f17bd23d6a5c85b74ce884c9.m3u8
+#EXTINF:-1 tvg-name="星卫电影台" tvg-id="星卫电影台" group-title="台湾频道",星卫电影台
+https://dispatch.ulivetv.net/v/live/cl7cs387s6v4.m3u8?stream_id=cl7cs387s6v4&timestamp=1686882085&rand=Xx6rPheLQY&uuid=9b647b3816b2a66a&from=web&sign=9a45755de7db907a8398ed04d589049f
+#EXTINF:-1 tvg-name="卫视电影台" tvg-id="卫视电影台" group-title="台湾频道",卫视电影台
+https://dispatch.ulivetv.net/v/live/cl7cjf5jgs00.m3u8?stream_id=cl7cjf5jgs00&timestamp=1686881126&rand=DlsgeUBs5O&uuid=9b647b3816b2a66a&from=web&sign=c53bf93ea4393c88758a20d29c832b81
+#EXTINF:-1 tvg-name="龙祥电影台" tvg-id="龙祥电影台" group-title="台湾频道",龙祥电影台
+https://dispatch.ulivetv.net/v/live/cl7cjqrlyzeo.m3u8?stream_id=cl7cjqrlyzeo&timestamp=1686878373&rand=7AYftgWmTO&uuid=9b647b3816b2a66a&from=web&sign=f40802a3acbf552fd6a6c48130e1bf80
+#EXTINF:-1 tvg-name="龙祥电影台" tvg-id="龙祥电影台" group-title="台湾频道",龙祥电影台
+http://pull-l3-cny.douyincdn.com/third/stream-c32278dece9f79334a2a878aaa730e95.m3u8
+#EXTINF:-1 tvg-name="天映频道" tvg-id="天映频道" group-title="台湾频道",天映频道
+http://pull-l3-cny.douyincdn.com/third/stream-4480903e93e7bf6ddde637e903c423a0.m3u8
+#EXTINF:-1 tvg-name="天映频道" tvg-id="天映频道" group-title="台湾频道",天映频道
+https://cdn3.indevs.in/stream/live/typd/
+#EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
+https://dispatch.ulivetv.net/v/live/cg48ogf0pj28.m3u8?stream_id=cg48ogf0pj28&timestamp=1686882242&rand=4BHzuh1XxP&uuid=9b647b3816b2a66a&from=web&sign=d9455760cd983c70808292af5158b68e
+#EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
+https://10.fast.hidns.vip/163189/ccm/
+#EXTINF:-1 tvg-name="天映经典" tvg-id="天映经典" group-title="台湾频道",天映经典
+https://cdn3.indevs.in/stream/live/ccm/
+#EXTINF:-1 tvg-name="纬来日本台" tvg-id="纬来日本台" group-title="台湾频道",纬来日本台
+https://pull-l3-cny.douyincdn.com/live/eadfa5859ed10931288456d303225404.m3u8
 #EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="抖音系",凤凰中文
 https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fhzw-T1h7Ksh0oVuCDaZVpmY8FjqLCPoSoDoxwCdIKqnkvUa2aJVUav5wamV1J9dI5Jfxs9rTV33WC6ANSg4x.flv
 #EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" group-title="抖音系",凤凰中文
@@ -797,8 +897,12 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 https://pull-mpeg-hs-cny-f5.douyincdn.com/live/fc-lelypvqcKKV1jAevEPFbNfUQBupZo7ODBa6WMJzv0h1uoxcvhaB2U7y2HaYGFSzVZtjygCtyhY4kYuDZ.flv
 #EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="抖音系",翡翠台
 https://pull-mpeg-hs-cny-f5.douyincdn.com/live/noIz2thXxV8s90Q0xkwhtrb85t3JC8.flv
+#EXTINF:-1 tvg-name="翡翠台" tvg-id="翡翠台" group-title="抖音系",翡翠台
+https://pull-l3-cny.douyincdn.com/live/55ffe9c49f89df8638ec1ac7722282ec.m3u8
 #EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="抖音系",明珠台
 https://pull-mpeg-hs-cny-f5.douyincdn.com/live/mz-ZlP3JXWe9qb10xtFZZh2g5rJXnd0opkO5bXfe9azXJ9YkKlN0mJ8l4W1gz32brzVZr1RsRHf8W816YB0.flv
+#EXTINF:-1 tvg-name="明珠台" tvg-id="明珠台" group-title="抖音系",明珠台
+https://pull-l3-cny.douyincdn.com/live/3adb3c4cd0f530ab6ab4d3c51d135c14.m3u8
 #EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="抖音系",TVBPlus
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 #EXTINF:-1 tvg-name="TVBPlus" tvg-id="TVBPlus" group-title="抖音系",TVBPlus
@@ -829,3 +933,61 @@ https://pull-mpeg-hs-cny-f5.douyincdn.com/live/76-lSqus2PHYNGHa0gCwYNqveXWQt6hAw
 https://pull-mpeg-hs-cny-f5.douyincdn.com/live/31-v8vQqY6yG444eXo0tRGUEYrTRtuUvp2OjqPCrESQ7iPouFwZ6UXsG9uvl5XRjpeWk35t1DqYRsMyV4fq.flv
 #EXTINF:-1 tvg-name="RTHK32" tvg-id="RTHK32" group-title="抖音系",RTHK32
 https://pull-mpeg-hs-cny-f5.douyincdn.com/live/32-1CBU9w9Wj1S0cEYDPyjXobJeLBQpl23uFfHiOD06EYRyU9O4YHGaYE51GHgHQTNIJ8k5wKRyLBIhKLFO.flv
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="抖音系",美亚电影台
+http://pull-l3-cny.douyincdn.com/third/stream-b16e0049bdda5f54e62d3c9b694d81ff.m3u8
+#EXTINF:-1 tvg-name="美亚电影台" tvg-id="美亚电影台" group-title="抖音系",美亚电影台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/HKTV_MY13359.flv
+#EXTINF:-1 tvg-name="台视" tvg-id="台视" group-title="抖音系",台视
+https://pull-l3-cny.douyincdn.com/live/fe2845fcc7cff705506676af7bd0a48c.m3u8
+#EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="抖音系",台视新闻
+https://pull-l3-cny.douyincdn.com/live/40fb8a9a0b7908ed4a16f401d382d2e0.m3u8
+#EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="抖音系",中视
+https://pull-l3-cny.douyincdn.com/live/83046b685e466342f0af171da991227e.m3u8
+#EXTINF:-1 tvg-name="中视新闻" tvg-id="中视新闻" group-title="抖音系",中视新闻
+https://pull-l3-cny.douyincdn.com/live/450c6bf01452de19ead0606da74ca939.m3u8
+#EXTINF:-1 tvg-name="民视" tvg-id="民视" group-title="抖音系",民视
+https://pull-l3-cny.douyincdn.com/live/d00dbb6b23ab4d240dbee127d0e818e0.m3u8
+#EXTINF:-1 tvg-name="民视新闻" tvg-id="民视新闻" group-title="抖音系",民视新闻
+https://pull-l3-cny.douyincdn.com/live/d985b4b5c04078c7f9a4d459dc9948f3.m3u8
+#EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="抖音系",TVBS新闻
+https://pull-l3-cny.douyincdn.com/live/3ae4dae8f6f0b2e29ee77c44e2c9dc9c.m3u8
+#EXTINF:-1 tvg-name="TVBS欢乐" tvg-id="TVBS欢乐" group-title="抖音系",TVBS欢乐
+https://pull-l3-cny.douyincdn.com/live/0502faa0f2ecacd2c854947406e203bd.m3u8
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="抖音系",TVBS亚洲
+http://pull-l3-cny.douyincdn.com/third/stream-9f6ea8b662a55d5fa562ebaeb2880bfc.m3u8
+#EXTINF:-1 tvg-name="东森新闻" tvg-id="东森新闻" group-title="抖音系",东森新闻
+https://pull-l3-cny.douyincdn.com/live/YesLiveTV-180595d3-c670-4b9f-9b8c-667b4564a736.m3u8?by=yeslivetv_com
+#EXTINF:-1 tvg-name="东森超视" tvg-id="东森超视" group-title="抖音系",东森超视
+https://pull-l3-cny.douyincdn.com/live/a801eae15f893ebef9055e32764b8b9f.m3u8
+#EXTINF:-1 tvg-name="中天新闻" tvg-id="中天新闻" group-title="抖音系",中天新闻
+https://pull-l3-cny.douyincdn.com/live/18a950196dcd7cd158284a553f2ef062.m3u8
+#EXTINF:-1 tvg-name="年代新闻" tvg-id="年代新闻" group-title="抖音系",年代新闻
+https://pull-l3-cny.douyincdn.com/live/b1adacd836846795873b3090828b7e60.m3u8
+#EXTINF:-1 tvg-name="纬来体育" tvg-id="纬来体育" group-title="抖音系",纬来体育
+https://pull-l3-cny.douyincdn.com/live/d7c7ae6898968139229edf33e1f3fe18.m3u8
+#EXTINF:-1 tvg-name="靖天电影" tvg-id="靖天电影" group-title="抖音系",靖天电影
+http://pull-l3-cny.douyincdn.com/third/stream-2ce10c5078ec753f8f50f4c3897e8f76.m3u8
+#EXTINF:-1 tvg-name="龙华戏剧" tvg-id="龙华戏剧" group-title="抖音系",龙华戏剧
+https://pull-l3-cny.douyincdn.com/live/414b25ea3ca3456a943f05af749aa878.m3u8
+#EXTINF:-1 tvg-name="影迷数位电影台" tvg-id="影迷数位电影台" group-title="抖音系",影迷数位电影台
+http://pull-l3-cny.douyincdn.com/third/stream-6ea2b038f2ce633a65f0450895f6679e.m3u8
+#EXTINF:-1 tvg-name="TVBS" tvg-id="TVBS" group-title="抖音系",TVBS
+https://pull-l3-cny.douyincdn.com/live/576f851c9d466a7a8fc45e40cbc18381.m3u8
+#EXTINF:-1 tvg-name="TVBS精采" tvg-id="TVBS精采" group-title="抖音系",TVBS精采
+http://pull-l3-cny.douyincdn.com/third/stream-e6b6ef594c30eb3f3de0fa4ba0ce86e6.m3u8
+#EXTINF:-1 tvg-name="中天综合" tvg-id="中天综合" group-title="抖音系",中天综合
+http://pull-l3-cny.douyincdn.com/third/stream-5f26752efeee9e0c53cf6b530640ce60.m3u8
+#EXTINF:-1 tvg-name="三立LIVE" tvg-id="三立LIVE" group-title="抖音系",三立LIVE
+https://pull-l3-cny.douyincdn.com/live/d61a774c221aca2aa91da6d214f88f0f.m3u8
+#EXTINF:-1 tvg-name="卫视中文台" tvg-id="卫视中文台" group-title="抖音系",卫视中文台
+https://pull-l3-cny.douyincdn.com/live/678e58f5be1ba4a62fe98ac09a1cccbf.m3u8
+#EXTINF:-1 tvg-name="星卫电影台" tvg-id="星卫电影台" group-title="抖音系",星卫电影台
+https://pull-l3-cny.douyincdn.com/live/86d60dc8f17bd23d6a5c85b74ce884c9.m3u8
+#EXTINF:-1 tvg-name="龙祥电影台" tvg-id="龙祥电影台" group-title="抖音系",龙祥电影台
+http://pull-l3-cny.douyincdn.com/third/stream-c32278dece9f79334a2a878aaa730e95.m3u8
+#EXTINF:-1 tvg-name="天映频道" tvg-id="天映频道" group-title="抖音系",天映频道
+http://pull-l3-cny.douyincdn.com/third/stream-4480903e93e7bf6ddde637e903c423a0.m3u8
+#EXTINF:-1 tvg-name="纬来日本台" tvg-id="纬来日本台" group-title="抖音系",纬来日本台
+https://pull-l3-cny.douyincdn.com/live/eadfa5859ed10931288456d303225404.m3u8
+#EXTINF:-1 tvg-name="J2" tvg-id="J2" group-title="抖音系",J2
+https://pull-l3-cny.douyincdn.com/live/36c42d95d7d57e0f6beeb06f9e1e8ae2.m3u8
