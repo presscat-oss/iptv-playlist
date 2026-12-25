@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-#EXTINF:-1 tvg-name="2026-12-25 09:48" tvg-id="2026-12-25 09:48" group-title="2026-12-25 09:48",2026-12-25 09:48
+#EXTINF:-1 tvg-name="2026-12-25 10:04" tvg-id="2026-12-25 10:04" group-title="2026-12-25 10:04",2026-12-25 10:04
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="央视频道",CCTV1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -65,6 +65,10 @@ http://112.109.206.234:9999/rtp/239.255.40.183:8208
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 #EXTINF:-1 tvg-name="CGTN 法语" tvg-id="CGTN 法语" group-title="央视频道",CGTN 法语
 http://112.109.206.234:9999/rtp/239.255.40.178:8208
+#EXTINF:-1 tvg-name="CCTV+1" tvg-id="CCTV+1" group-title="央视频道",CCTV+1
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV+2" tvg-id="CCTV+2" group-title="央视频道",CCTV+2
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="北京卫视" tvg-id="北京卫视" group-title="卫视频道",北京卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 #EXTINF:-1 tvg-name="东方卫视" tvg-id="东方卫视" group-title="卫视频道",东方卫视
@@ -163,6 +167,8 @@ http://107.150.60.122/live/nfws.m3u8
 http://play.kankanlive.com/live/1711956137852982.m3u8
 #EXTINF:-1 tvg-name="吉林市综合" tvg-id="吉林市综合" group-title="吉林本地",吉林市综合
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
+#EXTINF:-1 tvg-name="吉林市综合" tvg-id="吉林市综合" group-title="吉林本地",吉林市综合
+https://stream2.jlntv.cn/jilin1/sd/live.m3u8
 #EXTINF:-1 tvg-name="吉林生活" tvg-id="吉林生活" group-title="吉林本地",吉林生活
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
 #EXTINF:-1 tvg-name="吉林生活" tvg-id="吉林生活" group-title="吉林本地",吉林生活
@@ -211,14 +217,34 @@ http://stream10.jlntv.cn/huadian/sd/live.m3u8
 http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="舒兰新闻综合" tvg-id="舒兰新闻综合" group-title="吉林本地",舒兰新闻综合
 http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="长春综合" tvg-id="长春综合" group-title="吉林本地",长春综合
+https://stream2.jlntv.cn/jlcc/sd/live.m3u8
+#EXTINF:-1 tvg-name="松原新闻综合" tvg-id="松原新闻综合" group-title="吉林本地",松原新闻综合
+https://stream2.jlntv.cn/sytv/sd/live.m3u8
+#EXTINF:-1 tvg-name="白城新闻综合" tvg-id="白城新闻综合" group-title="吉林本地",白城新闻综合
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-name="辽源新闻综合" tvg-id="辽源新闻综合" group-title="吉林本地",辽源新闻综合
+https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
+#EXTINF:-1 tvg-name="白山新闻综合" tvg-id="白山新闻综合" group-title="吉林本地",白山新闻综合
+https://stream2.jlntv.cn/baishan1/sd/live.m3u8
+#EXTINF:-1 tvg-name="延边新闻综合" tvg-id="延边新闻综合" group-title="吉林本地",延边新闻综合
+https://stream2.jlntv.cn/jlyb/sd/live.m3u8
+#EXTINF:-1 tvg-name="集安综合" tvg-id="集安综合" group-title="吉林本地",集安综合
+https://stream2.jlntv.cn/ja/sd/live.m3u8
+#EXTINF:-1 tvg-name="汪清综合" tvg-id="汪清综合" group-title="吉林本地",汪清综合
+http://stream5.jlntv.cn/wq/sd/live.m3u8
 #EXTINF:-1 tvg-name="四平综合" tvg-id="四平综合" group-title="吉林本地",四平综合
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+#EXTINF:-1 tvg-name="四平综合" tvg-id="四平综合" group-title="吉林本地",四平综合
+https://stream2.jlntv.cn/sptv/sd/live.m3u8
 #EXTINF:-1 tvg-name="通化综合" tvg-id="通化综合" group-title="吉林本地",通化综合
 http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 #EXTINF:-1 tvg-name="通化综合" tvg-id="通化综合" group-title="吉林本地",通化综合
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 #EXTINF:-1 tvg-name="通化综合" tvg-id="通化综合" group-title="吉林本地",通化综合
 http://139.211.217.79:9004/hls/75/index.m3u8
+#EXTINF:-1 tvg-name="通化综合" tvg-id="通化综合" group-title="吉林本地",通化综合
+https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
 #EXTINF:-1 tvg-name="中国教育1" tvg-id="中国教育1" group-title="教育少儿",中国教育1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-1-HQ/G_CETV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="中国教育2" tvg-id="中国教育2" group-title="教育少儿",中国教育2
@@ -1101,6 +1127,8 @@ https://play-drm.aliiptv.com/live/MeiAhMovieChannel.m3u8?verify=1790055496-CjeOs
 https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
 #EXTINF:-1 tvg-name="纬来育乐" tvg-id="纬来育乐" group-title="台湾频道",纬来育乐
 https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
+#EXTINF:-1 tvg-name="纬来育乐" tvg-id="纬来育乐" group-title="台湾频道",纬来育乐
+https://live.catvod.com/live.php?id=videolandyule
 #EXTINF:-1 tvg-name="纬来综合" tvg-id="纬来综合" group-title="台湾频道",纬来综合
 https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
 #EXTINF:-1 tvg-name="原视 TITV 台湾" tvg-id="原视 TITV 台湾" group-title="台湾频道",原视 TITV 台湾
@@ -1169,6 +1197,8 @@ https://c.mjh.nz/abc-nsw.m3u8
 https://c.mjh.nz/abc-kids.m3u8
 #EXTINF:-1 tvg-name="ABC Me 澳大利亚" tvg-id="ABC Me 澳大利亚" group-title="国际频道",ABC Me 澳大利亚
 https://c.mjh.nz/abc-me.m3u8
+#EXTINF:-1 tvg-name="CGTN 环球商业" tvg-id="CGTN 环球商业" group-title="国际频道",CGTN 环球商业
+https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 #EXTINF:-1 tvg-name="France 24 法语" tvg-id="France 24 法语" group-title="国际频道",France 24 法语
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8
 #EXTINF:-1 tvg-name="Euronews 法语" tvg-id="Euronews 法语" group-title="国际频道",Euronews 法语
