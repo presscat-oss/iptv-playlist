@@ -106,8 +106,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 tvg-name="东南卫视" tvg-id="东南卫视" group-title="卫视频道",东南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="海峡卫视" tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
-http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
-#EXTINF:-1 tvg-name="海峡卫视" tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
 http://bobohome.ignorelist.com:20247/migu?id=849119120.m3u8
 #EXTINF:-1 tvg-name="海峡卫视" tvg-id="海峡卫视" group-title="卫视频道",海峡卫视
 http://116.147.111.52:1234/849119120
@@ -718,8 +716,6 @@ https://test.946985.filegear-sg.me/proxy/84de4c236d106553
 #EXTINF:-1 tvg-name="now星影台" tvg-id="now星影台" group-title="港澳频道",now星影台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=19&s=2
 #EXTINF:-1 tvg-name="now星影台" tvg-id="now星影台" group-title="港澳频道",now星影台
-http://qingyi.7766.org:7003/0.ts
-#EXTINF:-1 tvg-name="now星影台" tvg-id="now星影台" group-title="港澳频道",now星影台
 http://aktv.top/AKTV/live/aktv2/now/AKTV.m3u8
 #EXTINF:-1 tvg-name="nowPrime" tvg-id="nowPrime" group-title="港澳频道",nowPrime
 http://83dalshocjcy.gzstv.com/live/A1dFLUIRdxFIGLZNSSobpYVlGqY32P.flv
@@ -975,8 +971,6 @@ http://webcast.hkstv.tv:80/livestream/mutfysrq/playlist.m3u8?hls_ctx=9dl33ad6
 http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 #EXTINF:-1 tvg-name="香港卫视" tvg-id="香港卫视" group-title="港澳频道",香港卫视
 https://stream1.freetv.fun/6130c4439e91813125415b749209467f8da4f3d09d09ac80d7848321fc5e709e.m3u8
-#EXTINF:-1 tvg-name="台视" tvg-id="台视" group-title="台湾频道",台视
-https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
 https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="台视新闻" tvg-id="台视新闻" group-title="台湾频道",台视新闻
@@ -988,13 +982,9 @@ https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
 #EXTINF:-1 tvg-name="台视财经" tvg-id="台视财经" group-title="台湾频道",台视财经
 https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
 #EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="台湾频道",中视
-https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
-#EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="台湾频道",中视
 http://37.27.111.214:8080/live/7/hls.m3u8
 #EXTINF:-1 tvg-name="中视新闻" tvg-id="中视新闻" group-title="台湾频道",中视新闻
 https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
-#EXTINF:-1 tvg-name="中视菁采台" tvg-id="中视菁采台" group-title="台湾频道",中视菁采台
-http://167.88.62.43:64009/0.ts
 #EXTINF:-1 tvg-name="华视" tvg-id="华视" group-title="台湾频道",华视
 https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
 #EXTINF:-1 tvg-name="民视" tvg-id="民视" group-title="台湾频道",民视
@@ -1311,6 +1301,16 @@ https://live3vox.antenaplay.ro/a3free/a3free.m3u8
 https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8
 #EXTINF:-1 tvg-name="TRT EBA Ortaokul" tvg-id="TRT EBA Ortaokul" group-title="国际频道",TRT EBA Ortaokul
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" tvg-id="海峡卫视" group-title="H265专用（勿投屏）",海峡卫视
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 tvg-name="now星影台" tvg-id="now星影台" group-title="H265专用（勿投屏）",now星影台
+http://qingyi.7766.org:7003/0.ts
+#EXTINF:-1 tvg-name="台视" tvg-id="台视" group-title="H265专用（勿投屏）",台视
+https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
+#EXTINF:-1 tvg-name="中视" tvg-id="中视" group-title="H265专用（勿投屏）",中视
+https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
+#EXTINF:-1 tvg-name="中视菁采台" tvg-id="中视菁采台" group-title="H265专用（勿投屏）",中视菁采台
+http://167.88.62.43:64009/0.ts
 #EXTINF:-1 tvg-name="惊艳1" tvg-id="惊艳1" group-title="野台频道",惊艳1
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
 #EXTINF:-1 tvg-name="松视1" tvg-id="松视1" group-title="野台频道",松视1
