@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-#EXTINF:-1 tvg-name="2026-12-25 14:31" tvg-id="2026-12-25 14:31" group-title="2026-12-25 14:31",2026-12-25 14:31
+#EXTINF:-1 tvg-name="2026-12-25 20:01" tvg-id="2026-12-25 20:01" group-title="2026-12-25 20:01",2026-12-25 20:01
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="央视频道",CCTV1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
