@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-#EXTINF:-1 tvg-name="2026-12-26 09:41" tvg-id="2026-12-26 09:41" group-title="2026-12-26 09:41",2026-12-26 09:41
+#EXTINF:-1 tvg-name="2026-12-26 10:02" tvg-id="2026-12-26 10:02" group-title="2026-12-26 10:02",2026-12-26 10:02
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" group-title="央视频道",CCTV1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -598,19 +598,15 @@ http://70.39.201.210/gatt/?id=gat%3A%3Atvbs-news
 #EXTINF:-1 tvg-name="TVBS新闻" tvg-id="TVBS新闻" group-title="台湾频道",TVBS新闻
 https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
-http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+http://70.39.201.210/gatt/?id=gat%3A%3Atvbs-asia
+#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
-http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
-#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
-http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
-#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
-http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 #EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
 http://50.7.38.210:8072/Tvbasia/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-#EXTINF:-1 tvg-name="TVBS亚洲" tvg-id="TVBS亚洲" group-title="台湾频道",TVBS亚洲
-http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 #EXTINF:-1 tvg-name="TVBS" tvg-id="TVBS" group-title="台湾频道",TVBS
 https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 #EXTINF:-1 tvg-name="东森新闻" tvg-id="东森新闻" group-title="台湾频道",东森新闻
